@@ -36,7 +36,7 @@ Dynamic Links
 
 Firestore
 
-1. [[1|1]]
+1. [[Get Started|Firestore - Get Started]]
 --- 
 
 
