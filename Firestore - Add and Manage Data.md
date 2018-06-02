@@ -20,7 +20,7 @@ var messageRef:DocumentReference = db.collection("rooms")
                     .collection("messages").document("message1");
 ````
 
-#### Add Data#
+#### Add Data
 
 
 [Set a document](https://firebase.google.com/docs/firestore/manage-data/add-data#set_a_document)
@@ -93,5 +93,40 @@ frankDocRef.setData({
 db.collection("users").document("frank").updateData({
     "age":13,
     "favorites.color": "Red"
+});
+````
+
+#### Transactions and Batched Writes 
+
+Updating data with transactions 
+// Not Available
+
+[Batched writes](https://firebase.google.com/docs/firestore/manage-data/transactions#batched-writes)
+
+````actionscript
+// Get new write batch
+var batch:WriteBatch = db.batch();
+
+// Set the value of 'NYC'
+var nycRef:DocumentReference = db.collection("cities").document("NYC");
+batch.setData({}, nycRef);
+
+// Update the population of 'SF'
+var sfRef:DocumentReference = db.collection("cities").document("SF");
+batch.updateData({"population": 1000000 }, sfRef);
+
+// Delete the city 'LA'
+var laRef:DocumentReference = db.collection("cities").document("LA");
+batch.deleteDocument(laRef);
+
+batch.commit(function(error:FirestoreError):void{
+
+});
+````
+
+[Delete Data](https://firebase.google.com/docs/firestore/manage-data/delete-data)
+````actionscript
+db.collection("cities").document("DC").remove(function(path:String, error:FirestoreError):void{
+
 });
 ````

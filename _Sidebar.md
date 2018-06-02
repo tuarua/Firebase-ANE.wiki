@@ -39,6 +39,7 @@ Firestore
 1. [[Configuring the ANE|Firestore - Configuring the ANE]]
 2. [[Get Started|Firestore - Get Started]]
 3. [[Add and Manage Data|Firestore - Add and Manage Data]]
+4. [[Query Data|Firestore - Query Data]]
 --- 
 
 
