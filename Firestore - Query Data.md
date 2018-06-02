@@ -186,7 +186,7 @@ var query:Query = citiesRef.where("state", "==", "CA");
 
 ````actionscript
 // The following query returns all the capital cities:
-var capitalCities:Query = db.collection("cities").where("capital", "==", true)
+var capitalCities:Query = db.collection("cities").where("capital", "==", true);
 ````
 
 ````actionscript
@@ -200,4 +200,55 @@ citiesRef.where("name", ">=", "San Francisco");
 ````actionscript
 citiesRef.where("state", "==", "CO").where("name", "==", "Denver");
 citiesRef.where("state", "==" ,"CA").where("population", "<", 1000000);
+````
+
+[Order and Limit Data](https://firebase.google.com/docs/firestore/query-data/order-limit-data#order_and_limit_data)
+
+````actionscript
+citiesRef.order("name").limit(3);
+````
+
+````actionscript
+citiesRef.order("name", true).limit(3);
+````
+
+````actionscript
+citiesRef.order("state").order("population", true);
+````
+
+````actionscript
+citiesRef.where("population", ">", 100000).order("population").limit(2);
+````
+
+
+### Paginate Data
+
+[Add a simple cursor to a query](https://firebase.google.com/docs/firestore/query-data/query-cursors#add_a_simple_cursor_to_a_query)
+
+````actionscript
+// Get all cities with population over one million, ordered by population.
+db.collection("cities").order("population").startAt(1000);
+````
+
+````actionscript
+// Get all cities with population less than one million, ordered by population.
+db.collection("cities").order("population").endAt(1000);
+````
+
+[Use a document snapshot to define the query cursor](https://firebase.google.com/docs/firestore/query-data/query-cursors#use_a_document_snapshot_to_define_the_query_cursor)
+
+// Not Available
+
+[Paginate a query](https://firebase.google.com/docs/firestore/query-data/query-cursors#paginate_a_query)
+
+// Available. Sample TODO
+
+[Set multiple cursor conditions](https://firebase.google.com/docs/firestore/query-data/query-cursors#set_multiple_cursor_conditions)
+
+````actionscript
+// Will return all Springfields
+db.collection("cities").order("name").order("state").startAt("Springfield");
+
+// Will return "Springfield, Missouri" and "Springfield, Wisconsin"
+db.collection("cities").order("name").order("state").startAt("Springfield", "Missouri");
 ````
