@@ -1,0 +1,42 @@
+## Android
+
+##### The ANE + Dependencies
+
+As well as adding all the dependencies from 'Core' and Analytics the following are also required
+
+````xml
+<extensions>
+   <extensionID>com.squareup.okhttp.okhttp</extensionID>
+   <extensionID>com.tuarua.firebase.FirestoreANE</extensionID>
+    ...
+</extensions>
+`````
+
+You will also need to include the following in your app manifest. Update accordingly.
+
+````xml
+<manifest android:installLocation="auto">
+   <uses-permission android:name="android.permission.INTERNET"/>
+   <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+   <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"/>
+   ...
+</manifest>
+`````
+
+-------------
+
+## iOS
+
+##### The ANE + Dependencies
+
+N.B. You must use a Mac to build an iOS app using this ANE. Windows is NOT supported.
+
+As well as adding all the dependencies from 'Core' and Analytics the following are also required
+
+````xml
+<extensions>
+   <extensionID>com.tuarua.firebase.FirestoreANE</extensionID>
+    ...
+</extensions>
+`````
+
