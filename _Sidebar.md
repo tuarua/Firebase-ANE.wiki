@@ -64,7 +64,11 @@ Remote Config
 
 Storage
 
-1. [[1|1]]
+1. [[Configuring the ANE|Storage - Configuring the ANE]]
+2. [[Get Started|Storage - Get Started]]
+3. [[Create a Reference|Storage - Create a Reference]]
+4. [[Upload Files|Storage - Upload Files]]
+5. [[Download Files|Storage - Download Files]]
 --- 
 
 
