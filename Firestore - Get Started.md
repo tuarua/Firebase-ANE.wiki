@@ -2,7 +2,7 @@ https://firebase.google.com/docs/firestore/quickstart
 
 https://tuarua.github.io/asdocs/firebaseane/firestore/index.html
 
-###Get Started
+### Get Started
 
 [Initialize Cloud Firestore](https://firebase.google.com/docs/firestore/quickstart#set_up_your_development_environment)
 

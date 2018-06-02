@@ -1,6 +1,6 @@
 https://firebase.google.com/docs/firestore/data-model
 
-####Data Model
+#### Data Model
 
 [References](https://firebase.google.com/docs/firestore/data-model#references)
 
@@ -20,7 +20,7 @@ var messageRef:DocumentReference = db.collection("rooms")
                     .collection("messages").document("message1");
 ````
 
-####Add Data#
+#### Add Data#
 
 
 [Set a document](https://firebase.google.com/docs/firestore/manage-data/add-data#set_a_document)

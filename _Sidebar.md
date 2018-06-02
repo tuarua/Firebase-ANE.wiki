@@ -36,9 +36,9 @@ Dynamic Links
 
 Firestore
 
-1. [[Get Started|Firestore - Configuring the ANE]]
+1. [[Configuring the ANE|Firestore - Configuring the ANE]]
 2. [[Get Started|Firestore - Get Started]]
-3. [[Get Started|Firestore - Add and Manage Data]]
+3. [[Add and Manage Data|Firestore - Add and Manage Data]]
 --- 
 
 
