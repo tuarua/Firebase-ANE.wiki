@@ -97,4 +97,107 @@ db.collection("cities").getDocuments(function (snapshot:QuerySnapshot, error:Fir
 });
 ````
 
-### Get Realtime Updates with Cloud Firestore
+### Get Realtime Updates
+
+[Realtime Updates](https://firebase.google.com/docs/firestore/query-data/listen#top_of_page)
+
+````actionscript
+db.collection("cities").document("SF").addSnapshotListener(onDocSnapshot);
+private function onDocSnapshot(document:DocumentSnapshot, error:FirestoreError, realtime:Boolean):void {
+
+}
+````
+
+[Events for local changes](https://firebase.google.com/docs/firestore/query-data/listen#events-local-changes)
+
+````actionscript
+db.collection("cities").document("SF").addSnapshotListener(onDocSnapshot);
+private function onDocSnapshot(document:DocumentSnapshot, error:FirestoreError, realtime:Boolean):void {
+    if (error) {
+        return;
+    }
+    if (document != null) {
+        var source:String = document.metadata.hasPendingWrites ? "Local" : "Server";
+        trace("data source: " + source);
+    }
+}
+````
+
+[Events for metadata changes](https://firebase.google.com/docs/firestore/query-data/listen#events-metadata-changes)
+
+// Not Available
+
+[Listen to multiple documents in a collection](https://firebase.google.com/docs/firestore/query-data/listen#listen_to_multiple_documents_in_a_collection)
+
+// Not Available
+
+[View changes between snapshots](https://firebase.google.com/docs/firestore/query-data/listen#view_changes_between_snapshots)
+
+````actionscript
+db.collection("cities").document("SF").addSnapshotListener(onDocSnapshot);
+private function onDocSnapshot(document:DocumentSnapshot, error:FirestoreError, realtime:Boolean):void {
+    if (error) {
+        return;
+    }
+    if (document != null) {
+        for each (var diff:DocumentChange in document.documentChanges){
+            if (diff.type == DocumentChangeType.ADDED){
+                trace("New city")
+            }
+            if (diff.type == DocumentChangeType.MODIFIED){
+                trace("Modified city")
+            }
+            if (diff.type == DocumentChangeType.REMOVED){
+                trace("Removed  city")
+            }
+        }
+    }
+}
+````
+
+[Detach a listener](https://firebase.google.com/docs/firestore/query-data/listen#detach_a_listener)
+
+````actionscript
+sanFran.removeSnapshotListener(onDocSnapshot); //Important!! use a stored var for the DocumentReference
+````
+
+[Handle listen errors](https://firebase.google.com/docs/firestore/query-data/listen#handle_listen_errors)
+
+````actionscript
+db.collection("cities").document("SF").addSnapshotListener(onDocSnapshot);
+private function onDocSnapshot(document:DocumentSnapshot, error:FirestoreError, realtime:Boolean):void {
+    if (error) {
+        trace("Error retreiving collection: " + error);
+    }
+}
+````
+
+### Perform Simple and Compound Queries
+
+[Simple queries](https://firebase.google.com/docs/firestore/query-data/queries#simple_queries) 
+
+````actionscript
+// Create a reference to the cities collection
+var citiesRef:CollectionReference = db.collection("cities");
+
+// Create a query against the collection.
+var query:Query = citiesRef.where("state", "==", "CA");
+````
+
+````actionscript
+// The following query returns all the capital cities:
+var capitalCities:Query = db.collection("cities").where("capital", "==", true)
+````
+
+````actionscript
+citiesRef.where("state", "==" , "CA");
+citiesRef.where("population", "<", 100000);
+citiesRef.where("name", ">=", "San Francisco");
+````
+
+[Compound queries](https://firebase.google.com/docs/firestore/query-data/queries#compound_queries)
+
+````actionscript
+citiesRef.where("state", "==", "CO").where("name", "==", "Denver");
+citiesRef.where("state", "==" ,"CA").where("population", "<", 1000000);
+````
