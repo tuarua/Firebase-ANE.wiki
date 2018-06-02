@@ -69,10 +69,9 @@ Storage
 3. [[Create a Reference|Storage - Create a Reference]]
 4. [[Upload Files|Storage - Upload Files]]
 5. [[Download Files|Storage - Download Files]]
+6. [[Use File Metadata|Storage - Use File Metadata]]
+7. [[Delete Files|Storage - Delete Files]]
 --- 
-
-
-
 
 
 External Links
