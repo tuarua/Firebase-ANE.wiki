@@ -6,8 +6,9 @@ As well as adding all the dependencies from 'Core' and Analytics the following a
 
 ````xml
 <extensions>
-   <extensionID>com.squareup.okhttp.okhttp</extensionID>
-   <extensionID>com.tuarua.firebase.FirestoreANE</extensionID>
+    <extensionID>com.squareup.okhttp.okhttp</extensionID>
+    <extensionID>com.google.firebase.firebase-firestore</extensionID>
+    <extensionID>com.tuarua.firebase.FirestoreANE</extensionID>
     ...
 </extensions>
 `````
@@ -16,10 +17,10 @@ You will also need to include the following in your app manifest. Update accordi
 
 ````xml
 <manifest android:installLocation="auto">
-   <uses-permission android:name="android.permission.INTERNET"/>
-   <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
-   <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"/>
-   ...
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"/>
+    ...
 </manifest>
 `````
 
@@ -35,7 +36,7 @@ As well as adding all the dependencies from 'Core' and Analytics the following a
 
 ````xml
 <extensions>
-   <extensionID>com.tuarua.firebase.FirestoreANE</extensionID>
+    <extensionID>com.tuarua.firebase.FirestoreANE</extensionID>
     ...
 </extensions>
 `````

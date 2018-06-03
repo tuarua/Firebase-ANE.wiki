@@ -1,1 +1,51 @@
+## Android
+
+##### The ANE + Dependencies
+
+As well as adding all the dependencies from 'Core' and Analytics the following are also required
+
+````xml
+<extensions>
+    <extensionID>com.tuarua.firebase.PerformanceANE</extensionID>
+    <extensionID>com.google.firebase.firebase-perf</extensionID>
+    ...
+</extensions>
+`````
+
+You will also need to include the following in your app manifest. Update **_air.com.yourcompany.appid_** with your application Id,
+remembering to include the _**air.**_ prefix unless you are specifically removing it as part of your build options.
+
+````xml
+<manifest android:installLocation="auto">
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="com.google.android.providers.gsf.permission.READ_GSERVICES" />
+    <uses-permission android:name="com.google.android.providers.gsf.permission.WRITE_GSERVICES" />
+    ...
+    <application android:enabled="true">
+    <provider
+        android:name="com.google.firebase.perf.provider.FirebasePerfProvider"
+        android:authorities="air.com.yourcompany.appid.firebaseperfprovider"
+        android:exported="false"
+        android:initOrder="101" />
+    </application>
+    
+</manifest>
+`````
+
+-------------
+
+## iOS
+
+##### The ANE + Dependencies
+
+N.B. You must use a Mac to build an iOS app using this ANE. Windows is NOT supported.
+
+As well as adding all the dependencies from 'Core' and Analytics the following are also required
+
+````xml
+<extensions>
+    <extensionID>com.tuarua.firebase.PerformanceANE</extensionID>
+    ...
+</extensions>
+`````
 

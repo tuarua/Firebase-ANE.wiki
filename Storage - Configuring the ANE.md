@@ -6,7 +6,8 @@ As well as adding all the dependencies from 'Core' and Analytics the following a
 
 ````xml
 <extensions>
-   <extensionID>com.tuarua.firebase.StorageANE</extensionID>
+    <extensionID>com.tuarua.firebase.StorageANE</extensionID>
+    <extensionID>com.google.firebase.firebase-storage</extensionID>
     ...
 </extensions>
 `````
@@ -34,7 +35,7 @@ As well as adding all the dependencies from 'Core' and Analytics the following a
 
 ````xml
 <extensions>
-   <extensionID>com.tuarua.firebase.StorageANE</extensionID>
+    <extensionID>com.tuarua.firebase.StorageANE</extensionID>
     ...
 </extensions>
 `````
