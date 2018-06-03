@@ -46,7 +46,7 @@ var data:ByteArray = new ByteArray();
 // Create a reference to the file you want to upload
 var riversRef:StorageReference = storageRef.child("images/rivers.jpg");
 
-var uploadTask:UploadTask = storageRef.putBytes(data);
+var uploadTask:UploadTask = storageRef.putData(data);
 uploadTask.addEventListener(StorageEvent.TASK_COMPLETE, onUploadBytesSuccess, false, 0, true);
 ````
 
