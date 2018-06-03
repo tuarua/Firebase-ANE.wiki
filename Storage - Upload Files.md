@@ -39,6 +39,17 @@ Once you have a reference, you can upload files to Cloud Storage in two ways:
 1. Upload from data in memory
 2. Upload from a URL representing a file on device
 
+#### Upload from data in memory
+
+````actionscript
+var data:ByteArray = new ByteArray();
+// Create a reference to the file you want to upload
+var riversRef:StorageReference = storageRef.child("images/rivers.jpg");
+
+var uploadTask:UploadTask = storageRef.putBytes(data);
+uploadTask.addEventListener(StorageEvent.TASK_COMPLETE, onUploadBytesSuccess, false, 0, true);
+````
+
 #### Upload Local File
 
 You can upload local files on the devices, such as photos and videos from the camera, with the putFile method. 
