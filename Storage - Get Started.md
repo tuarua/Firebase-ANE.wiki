@@ -1,19 +1,23 @@
-https://firebase.google.com/docs/storage/ios/start
+> The contents of this page are based on the original [Firebase Documentation](https://firebase.google.com/docs/storage/ios/start)
 
-https://tuarua.github.io/asdocs/firebaseane/storage/index.html
+#### Set up Cloud Storage
 
-### Get Started
-
-[Set up Cloud Storage](https://firebase.google.com/docs/storage/ios/start#set_up)
+You must initialize Firebase before any Firebase reference is created or used. If you have already done this for another Firebase feature, you can skip this step.
 
 ````actionscript
-storage = StorageANE.storage;
+FirebaseANE.init();
 ````
 
-[Use multiple storage buckets](https://firebase.google.com/docs/storage/ios/start#use_multiple_storage_buckets)
+````actionscript
+var storage:StorageANE = StorageANE.storage;
+````
+
+#### Use multiple storage buckets
+
+If you want to use a storage bucket other than the default provided above, or use multiple storage buckets in a single app, you can create an instance of Storage that references your custom bucket:
 
 ````actionscript
 // Get a non-default Storage bucket
 StorageANE.url = "gs://my-custom-bucket";
-storage = StorageANE.storage;
+var storage:StorageANE = StorageANE.storage;
 ````
