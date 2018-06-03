@@ -36,7 +36,7 @@ spaceRef = storage.reference(storagePath);
 
 #### Navigate with References
 
-You can also use the _parent_ and _root_ methods to navigate up in our file hierarchy. _parent_ navigates up one level, while _root_ navigates all the way to the top.
+You can also use the **parent** and **root** methods to navigate up in our file hierarchy. **parent** navigates up one level, while **root** navigates all the way to the top.
 
 ````actionscript
 // Parent allows us to move to the parent of a reference
@@ -48,7 +48,7 @@ var imagesRef:StorageReference = storageRef.parent();
 var rootRef:StorageReference = storageRef.root();
 ````
 
-_child_, _parent_, and _root_ can be chained together multiple times, as each returns a reference. The exception is the _parent_ of _root_, which is _null_.
+**child**, **parent**, and **root** can be chained together multiple times, as each returns a reference. The exception is the **parent** of **root**, which is **null**.
 
 ````actionscript
 // References can be chained together multiple times
@@ -61,7 +61,7 @@ var nullRef:StorageReference = spaceRef.root().parent()
 
 #### Reference Properties
 
-You can inspect references to better understand the files they point to using the _path_, _name_, and _bucket_ properties. These properties get the file's full path, name, and bucket.
+You can inspect references to better understand the files they point to using the **path**, **name**, and **bucket** properties. These properties get the file's full path, name, and bucket.
 
 ````actionscript
 // Reference's path is: "images/space.jpg"
