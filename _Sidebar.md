@@ -6,31 +6,31 @@
 
 Project setup
 
-1. [[1|1]]
+1. [[Introduction|Project setup - Introduction]]
 ---
 
 
 Core
 
-1. [[1|1]]
+1. [[Configuring the ANE|Core - Configuring the ANE]]
 ---
 
 
 Analytics
 
-1. [[1|1]]
+1. [[Configuring the ANE|Analytics - Configuring the ANE]]
 ---
 
 
 Authentication
 
-1. [[1|1]]
+1. [[Configuring the ANE|Authentication - Configuring the ANE]]
 ---
 
 
 Dynamic Links
 
-1. [[1|1]]
+1. [[Configuring the ANE|Dynamic Links - Configuring the ANE]]
 ---
 
 
@@ -45,19 +45,19 @@ Firestore
 
 Messaging
 
-1. [[1|1]]
+1. [[Configuring the ANE|Messaging - Configuring the ANE]]
 --- 
 
 
 Performance 
 
-1. [[1|1]]
+1. [[Configuring the ANE|Performance - Configuring the ANE]]
 --- 
 
 
 Remote Config
 
-1. [[1|1]]
+1. [[Configuring the ANE|Remote Config - Configuring the ANE]]
 --- 
 
 
