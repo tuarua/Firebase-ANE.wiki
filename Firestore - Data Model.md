@@ -13,7 +13,7 @@ Collections and documents are created implicitly in Cloud Firestore. Simply assi
 #### Documents
 
 In Cloud Firestore, the unit of storage is the document. A document is a lightweight record that contains fields, which map to values. Each document is identified by a name.
-A document representing a user **alovelac**e might look like this:
+A document representing a user **alovelace** might look like this:
 
 ````
 alovelace: {
