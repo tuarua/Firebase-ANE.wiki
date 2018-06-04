@@ -1,25 +1,5 @@
 https://firebase.google.com/docs/firestore/data-model
 
-#### Data Model
-
-[References](https://firebase.google.com/docs/firestore/data-model#references)
-
-````actionscript
-var alovelaceDocumentRef:DocumentReference = db.collection("users").document("alovelace")
-
-var usersCollectionRef:CollectionReference = db.collection("users");
-
-var aLovelaceDocumentReference:DocumentReference = db.document("users/alovelace");
-````
-
-[Subcollections](https://firebase.google.com/docs/firestore/data-model#subcollections)
-
-````actionscript
-var messageRef:DocumentReference = db.collection("rooms")
-                    .document("roomA")
-                    .collection("messages").document("message1");
-````
-
 #### Add Data
 
 
