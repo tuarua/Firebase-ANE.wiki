@@ -6,7 +6,7 @@ This quickstart shows you how to set up Cloud Firestore, add data, then view the
 
 #### Create a Cloud Firestore project
 
-1. Open the Firebase Console and create a new project.
+1. Open the [Firebase Console](https://console.firebase.google.com/) and create a new project.
 2. In the Database section, click the Get Started button for Cloud Firestore.
 3. Select a starting mode for your Cloud Firestore Security Rules:
 
