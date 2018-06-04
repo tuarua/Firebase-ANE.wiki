@@ -33,7 +33,7 @@ You will also need to include the following in your app manifest. Update accordi
 
 N.B. You must use a Mac to build an iOS app using this ANE. Windows is NOT supported.
 
-As well as adding all the dependencies from 'Core' and Analytics the following are also required
+As well as adding all the dependencies from Analytics the following are also required
 
 ````xml
 <extensions>
