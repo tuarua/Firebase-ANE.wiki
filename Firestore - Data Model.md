@@ -15,7 +15,7 @@ Collections and documents are created implicitly in Cloud Firestore. Simply assi
 In Cloud Firestore, the unit of storage is the document. A document is a lightweight record that contains fields, which map to values. Each document is identified by a name.
 A document representing a user **alovelac**e might look like this:
 
-````json
+````
 alovelace: {
     first: "Ada"
     last: "Lovelace"
@@ -27,7 +27,7 @@ alovelace: {
 
 Complex, nested objects in a document are called maps. For example, you could structure the user's name from the example above with a map, like this:
 
-````json
+````
 alovelace: {
     name: {
         first: "Ada"
@@ -43,7 +43,7 @@ You may notice that documents look a lot like JSON. In fact, they basically are.
 
 Documents live in collections, which are simply containers for documents. For example, you could have a **users** collection to contain your various users, each represented by a document:
 
-````json
+````
 users: [
     alovelace: {
         first: "Ada",
