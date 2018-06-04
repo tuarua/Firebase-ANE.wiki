@@ -1,9 +1,19 @@
-https://firebase.google.com/docs/firestore/data-model
+> The contents of this page are based on the original [Firebase Documentation](https://firebase.google.com/docs/firestore/data-model)
 
-#### Add Data
+### Add Data to Cloud Firestore
+
+There are several ways to write data to Cloud Firestore:
+ - Set the data of a document within a collection, explicitly specifying a document identifier.
+ - Add a new document to a collection. In this case, Cloud Firestore automatically generates the document identifier.
+ - Create an empty document with an automatically generated identifier, and assign data to it later.
+
+This guide explains how to use the set, add, or update individual documents in Cloud Firestore. 
+If you want to write data in bulk, see [Transactions and Batched Writes](#).
 
 
-[Set a document](https://firebase.google.com/docs/firestore/manage-data/add-data#set_a_document)
+#### Set a document
+
+To create or overwrite a single document, use the **setData** method:
 
 ````actionscript
 db.collection("cities").document("LA").set({
@@ -19,15 +29,23 @@ db.collection("cities").document("LA").set({
 });
 ````
 
+If the document does not exist, it will be created. If the document does exist, its contents will be overwritten with the newly provided data, unless you specify that the data should be merged into the existing document, as follows:
+
 ````actionscript
 db.collection("cities").document("BJ").setData({"capital": true}, null, true);
 ````
 
-[Add a document](https://firebase.google.com/docs/firestore/manage-data/add-data#add_a_document)
+If you're not sure whether the document exists, pass the option to merge the new data with any existing document to avoid overwriting entire documents.
+
+#### Add a document
+
+When you use **setData** to create a document, you must specify an ID for the document to create. For example:
 
 ````actionscript
 db.collection("cities").document("new-city-id").setData(data);
 ````
+
+But sometimes there isn't a meaningful ID for the document, and it's more convenient to let Cloud Firestore auto-generate an ID for you. You can do this by calling **addDocument()**:
 
 ````actionscript
 var ref: DocumentReference;
@@ -35,6 +53,8 @@ ref = db.collection("cities").addDocument({
     "name": "Tokyo",
     "country": "Japan"});
 ````
+
+In some cases, it can be useful to create a document reference with an auto-generated ID, then use the reference later. For this use case, you can call **document**():
 
 ````actionscript
 var newCityRef:DocumentReference = db.collection("cities").document();
@@ -45,14 +65,20 @@ newCityRef.setData({
 });
 ````
 
-[Update a document](https://firebase.google.com/docs/firestore/manage-data/add-data#update-data)
+Behind the scenes, **.addDocument(...)** and **.document()** **.setData(...)** are completely equivalent, so you can use whichever is more convenient.
+
+#### Update a document
+
+To update some fields of a document without overwriting the entire document, use the **updateData**() method:
 
 ````actionscript
 var washingtonRef:DocumentReference = db.collection("cities").document("DC");
 washingtonRef.updateData({"capital": true});
 ````
 
-[Update fields in nested objects](https://firebase.google.com/docs/firestore/manage-data/add-data#update_fields_in_nested_objects)
+##### Update fields in nested objects
+
+If your document contains nested objects, you can use "dot notation" to reference nested fields within the document when you call **updateData()**:
 
 ````actionscript
 // Create an initial document to update.
@@ -75,6 +101,11 @@ db.collection("users").document("frank").updateData({
     "favorites.color": "Red"
 });
 ````
+
+
+
+
+
 
 #### Transactions and Batched Writes 
 
