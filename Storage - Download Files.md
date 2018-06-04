@@ -30,7 +30,7 @@ var httpsReference:StorageReference = storage.reference(null, "https://firebases
 
 #### Download in memory
 
-Download the file to a ByteArray in memory using the getData method. 
+Download the file to a ByteArray in memory using the **getData** method. 
 This is the easiest way to quickly download a file, but it must load entire contents of your file into memory. 
 If you request a file larger than your app's available memory, your app will crash. 
 To protect against memory issues, make sure to set the max size to something you know your app can handle, 
@@ -45,7 +45,7 @@ downloadTask.addEventListener(StorageErrorEvent.ERROR, onDownloadError, false, 0
 
 #### Download to a local file
 
-The write method downloads a file directly to a local device. 
+The **write** method downloads a file directly to a local device. 
 Use this if your users want to have access to the file while offline or to share in a different app. write 
 returns an DownloadTask which you can use to manage your download and monitor the status of the upload.
 
@@ -59,7 +59,7 @@ downloadTask.addEventListener(StorageErrorEvent.ERROR, onDownloadError, false, 0
 #### Generate a download URL
 
 If you already have download infrastructure based around URLs, or just want a URL to share, 
-you can get the download URL for a file by calling the downloadUrl method on a storage reference.
+you can get the download URL for a file by calling the **downloadUrl** method on a storage reference.
 
 ````actionscript
 // Create a reference to the file you want to download
