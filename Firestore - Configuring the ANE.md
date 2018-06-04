@@ -2,11 +2,12 @@
 
 ##### The ANE + Dependencies
 
-As well as adding all the dependencies from 'Core' and Analytics the following are also required
+As well as adding all the dependencies from Analytics the following are also required
 
 ````xml
 <extensions>
     <extensionID>com.squareup.okhttp.okhttp</extensionID>
+    <extensionID>com.google.guava.guava</extensionID>
     <extensionID>com.google.firebase.firebase-firestore</extensionID>
     <extensionID>com.tuarua.firebase.FirestoreANE</extensionID>
     ...
