@@ -42,6 +42,8 @@ Firestore
   - [[Data Model|Firestore - Data Model]]
   - [[Structure Data|Firestore - Structure Data]]
   - [[Add Data|Firestore - Add Data]]
+  - [[Transactions and Batched Writes|Firestore - Transactions and Batched Writes]]
+  - [[Delete Data|Firestore - Delete Data]]
 4. [[Query Data|Firestore - Query Data]]
 --- 
 

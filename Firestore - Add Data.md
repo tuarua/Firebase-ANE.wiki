@@ -86,9 +86,9 @@ var frankDocRef:DocumentReference = db.collection("users").document("frank");
 frankDocRef.setData({
     "name": "Frank",
     "favorites": {
-        "food": "Pizza", "color":
-                "Blue", "subject":
-                "recess"
+        "food": "Pizza", 
+        "color": "Blue", 
+        "subject": "recess"
     },
     "age":12
 });
