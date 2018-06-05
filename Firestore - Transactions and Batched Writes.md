@@ -29,10 +29,3 @@ batch.commit(function(error:FirestoreError):void{
 
 });
 ````
-
-[Delete Data](https://firebase.google.com/docs/firestore/manage-data/delete-data)
-````actionscript
-db.collection("cities").document("DC").remove(function(path:String, error:FirestoreError):void{
-
-});
-````
