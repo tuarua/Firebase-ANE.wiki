@@ -63,6 +63,8 @@ Performance
 Remote Config
 
 1. [[Configuring the ANE|Remote Config - Configuring the ANE]]
+2. [[Using|Remote Config - Using]]
+3. [[Sample App Walkthrough|Remote Config - Sample App Walkthrough]]
 --- 
 
 
