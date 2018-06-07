@@ -57,6 +57,9 @@ Messaging
 Performance 
 
 1. [[Configuring the ANE|Performance - Configuring the ANE]]
+2. [[Get Started|Performance - Get Started]]
+3. [[Automatic Traces|Performance - Automatic Traces]]
+4. [[Disable Performance Monitoring|Performance - Disable Performance Monitoring]]
 --- 
 
 
