@@ -127,24 +127,3 @@ You will also need to include the following in your app manifest.
     ]]>
 </InfoAdditions>
 `````
-
-Update **_XXXXXXXX_** with your Apple team identifier
-
-````xml
-<Entitlements>
-<![CDATA[
-    <key>keychain-access-groups</key>
-    <array>
-        <string>XXXXXXXX.*</string>
-    </array>
-    <key>get-task-allow</key>
-    <true/> // set to true for DEVELOPMENT ONLY
-    <key>application-identifier</key>
-    <string>XXXXXXXX.your.app.id</string>
-    <key>com.apple.developer.team-identifier</key>
-    <string>XXXXXXXX</string>
-    <key>aps-environment</key>
-    <string>development</string> // set to 'production' for non-development
-    ]]>
- </Entitlements>
-`````
