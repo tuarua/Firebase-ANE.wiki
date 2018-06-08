@@ -40,7 +40,11 @@ Firestore
   - [[Add Data|Firestore - Add Data]]
   - [[Transactions and Batched Writes|Firestore - Transactions and Batched Writes]]
   - [[Delete Data|Firestore - Delete Data]]
-4. [[Query Data|Firestore - Query Data]]
+4. Query Data
+  - [[Get Data|Firestore - Get Data]]
+  - [[Get Realtime Updates|Firestore - Get Realtime Updates]]
+  - [[Order and Limit Data |Firestore - Order and Limit Data]]
+  - [[Paginate Data|Firestore - Paginate Data]]
 --- 
 
 
