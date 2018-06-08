@@ -70,7 +70,7 @@ You will also need to include the following in your app manifest.
 `````
 
 Update **_XXXXXXXX_** with your Apple team identifier    
-Update **_com.yourcompany.appid**_ with your application Id
+Update **_com.yourcompany.appid_** with your application Id
 ````xml
 <Entitlements>
 <![CDATA[
