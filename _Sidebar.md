@@ -10,15 +10,11 @@ Project setup
 ---
 
 
-Core
-
-1. [[Configuring the ANE|Core - Configuring the ANE]]
----
-
-
 Analytics
 
 1. [[Configuring the ANE|Analytics - Configuring the ANE]]
+2. [[Get Started|Analytics - Get Started]]
+3. [[Set User Properties|Analytics - Set User Properties]]
 ---
 
 

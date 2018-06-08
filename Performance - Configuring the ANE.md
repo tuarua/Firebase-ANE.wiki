@@ -2,7 +2,7 @@
 
 ##### The ANE + Dependencies
 
-As well as adding all the dependencies from 'Core' and Analytics the following are also required
+As well as adding all the dependencies from Analytics the following are also required
 
 ````xml
 <extensions>
@@ -40,7 +40,7 @@ remembering to include the _**air.**_ prefix unless you are specifically removin
 
 N.B. You must use a Mac to build an iOS app using this ANE. Windows is NOT supported.
 
-As well as adding all the dependencies from 'Core' and Analytics the following are also required
+As well as adding all the dependencies from Analytics the following are also required
 
 ````xml
 <extensions>
