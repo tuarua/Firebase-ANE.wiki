@@ -69,8 +69,8 @@ You will also need to include the following in your app manifest.
 </InfoAdditions>
 `````
 
-Update **_XXXXXXXX_** with your Apple team identifier
-
+Update **_XXXXXXXX_** with your Apple team identifier    
+Update **_com.yourcompany.appid**_ with your application Id
 ````xml
 <Entitlements>
 <![CDATA[
@@ -81,7 +81,7 @@ Update **_XXXXXXXX_** with your Apple team identifier
     <key>get-task-allow</key>
     <true/> // set to true for DEVELOPMENT ONLY
     <key>application-identifier</key>
-    <string>XXXXXXXX.your.app.id</string>
+    <string>XXXXXXXX.com.yourcompany.appid</string>
     <key>com.apple.developer.team-identifier</key>
     <string>XXXXXXXX</string>
     <key>aps-environment</key>
