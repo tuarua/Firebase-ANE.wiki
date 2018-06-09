@@ -23,7 +23,7 @@ Authentication
 1. [[Configuring the ANE|Authentication - Configuring the ANE]]
 2. [[Get Started|Authentication - Get Started]]
 3. [[Get Started|Authentication - Manage Users]]
-4. [[Anonymous Authentication|Authentication - Anonymous Authentication]
+4. [[Anonymous Authentication|Authentication - Anonymous Authentication]]
 ---
 
 
