@@ -1,7 +1,5 @@
 > The contents of this page are based on the original [Firebase Documentation](https://firebase.google.com/docs/firestore/query-data/queries)
 
-### Perform simple and compound queries 
-
 Cloud Firestore provides powerful query functionality for specifying which documents you want to retrieve from a 
 collection. These queries can also be used with either **getDocument()** or **addSnapshotListener()**, as described 
 in [Get Data](https://github.com/tuarua/Firebase-ANE/wiki/Firestore---Get-Data) 
