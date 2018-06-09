@@ -1,7 +1,5 @@
 > The contents of this page are based on the original [Firebase Documentation](https://firebase.google.com/docs/firestore/data-model)
 
-### Cloud Firestore Data Model
-
 Cloud Firestore is a NoSQL, document-oriented database. Unlike a SQL database, there are no tables or rows. Instead, you store data in documents, which are organized into collections.
 
 Each document contains a set of key-value pairs. Cloud Firestore is optimized for storing large collections of small documents.
