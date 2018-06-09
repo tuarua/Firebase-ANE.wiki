@@ -46,7 +46,7 @@ auth.currentUser.updatePassword("newpass");
 
 #### Send a password reset email
 
-You can send a password reset email to a user with the sendPasswordResetEmail() method. For example:
+You can send a password reset email to a user with the **sendPasswordResetEmail()** method. For example:
 
 ````actionscript
 auth.sendPasswordResetEmail("test@test.com");
@@ -68,7 +68,7 @@ You can also send password reset emails from the Firebase console.
 
 #### Delete a user
 
-You can delete a user account with the remove() method. For example:
+You can delete a user account with the **remove()** method. For example:
 
 ````actionscript
 auth.currentUser.remove();
@@ -80,7 +80,7 @@ You can also delete users from the Authentication section of the [Firebase conso
 
 Some security-sensitive actions—such as deleting an account, setting a primary email address, and changing a 
 password—require that the user has recently signed in. If you perform one of these actions, and the user signed 
-in too long ago, the action fails with the AuthErrorCode.CREDENTIAL_TOO_OLD error. When this happens, re-authenticate 
+in too long ago, the action fails with the **AuthErrorCode.CREDENTIAL_TOO_OLD** error. When this happens, re-authenticate 
 the user by getting new sign-in credentials from the user and passing the credentials to **reauthenticate**. For example:
 
 ````actionscript
