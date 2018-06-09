@@ -1,7 +1,5 @@
 > The contents of this page are based on the original [Firebase Documentation](https://firebase.google.com/docs/storage/ios/create-reference)
 
-### Create a Storage Reference
-
 Your files are stored in a [Google Cloud Storage bucket](https://cloud.google.com/storage). The files in this bucket are presented in a hierarchical structure, just like the file system on your local hard disk, or the data in the Firebase Realtime Database. By creating a reference to a file, your app gains access to it. These references can then be used to upload or download data, get or update metadata or delete the file. A reference can either point to a specific file or to a higher level node in the hierarchy.
 
 If you've used the [Firebase Realtime Database](https://firebase.google.com/docs/database/), these paths should seem very familiar to you. However, your file data is stored in Google Cloud Storage, not in the Realtime Database.
