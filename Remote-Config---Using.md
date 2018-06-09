@@ -1,7 +1,5 @@
 > The contents of this page are based on the original [Firebase Documentation](https://firebase.google.com/docs/remote-config/)
 
-### Use Firebase Remote Config
-
 You can use Firebase Remote Config to define parameters in your app and update their values in the cloud, allowing 
 you to modify the appearance and behavior of your app without distributing an app update.
 
