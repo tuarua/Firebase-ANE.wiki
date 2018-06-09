@@ -1,7 +1,5 @@
 > The contents of this page are based on the original [Firebase Documentation](https://firebase.google.com/docs/firestore/query-data/listen)
 
-### Get realtime updates
-
 You can listen to a document with the **addSnapshotListener()** method. An initial call using the callback you provide 
 creates a document snapshot immediately with the current contents of the single document. 
 Then, each time the contents change, another call updates the document snapshot.
