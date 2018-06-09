@@ -1,7 +1,5 @@
 > The contents of this page are based on the original [Firebase Documentation](https://firebase.google.com/docs/storage/ios/file-metadata)
 
-### Use File Metadata
-
 After uploading a file to Cloud Storage reference, you can also get and update the file metadata, for example to update the content type. Files can also store custom key/value pairs with additional file metadata.
 
 >**Note:** By default, Cloud Storage buckets require Firebase Authentication to upload files. You can [change your Firebase 
