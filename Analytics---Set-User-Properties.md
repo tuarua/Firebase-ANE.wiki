@@ -1,7 +1,5 @@
 > The contents of this page are based on the original [Firebase Documentation](https://firebase.google.com/docs/analytics/ios/properties)
 
-### Set User Properties 
-
 User properties are attributes you define to describe segments of your user base, such as language preference or geographic location.
 
 Analytics automatically logs some [user properties](https://support.google.com/firebase/answer/6317486); you don't need to add any code to enable them. 
