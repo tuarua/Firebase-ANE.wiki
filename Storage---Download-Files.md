@@ -1,7 +1,5 @@
 > The contents of this page are based on the original [Firebase Documentation](https://firebase.google.com/docs/storage/ios/download-files)
 
-### Download Files
-
 Cloud Storage allows developers to quickly and easily download files to a Google Cloud Storage bucket provided and managed by Firebase.
 
 >**Note:** By default, Cloud Storage buckets require Firebase Authentication to upload files. You can [change your Firebase 
