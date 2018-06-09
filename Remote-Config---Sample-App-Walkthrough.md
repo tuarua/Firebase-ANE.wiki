@@ -1,7 +1,5 @@
 > The contents of this page are based on the original [Firebase Documentation](https://firebase.google.com/docs/remote-config/ios)
 
-### Firebase Remote Config Sample App Walkthrough 
-
 This guide walks you through the steps involved in integrating Remote Config into your AIR app.
 
 #### Create a Remote Config project for the quickstart sample
