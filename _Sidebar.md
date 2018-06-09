@@ -27,6 +27,8 @@ Authentication
 Dynamic Links
 
 1. [[Configuring the ANE|Dynamic Links - Configuring the ANE]]
+2. [[Create Dynamic Links|Dynamic Links - Create Dynamic Links]]
+3. [[Receive Dynamic Links|Dynamic Links - Receive Dynamic Links]]
 ---
 
 
