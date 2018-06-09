@@ -1,7 +1,5 @@
 > The contents of this page are based on the original [Firebase Documentation](https://firebase.google.com/docs/firestore/query-data/get-data)
 
-### Get data
-
 There are two ways to retrieve data stored in Cloud Firestore. Either of these methods can be used with documents, 
 collections of documents, or the results of queries:
 
