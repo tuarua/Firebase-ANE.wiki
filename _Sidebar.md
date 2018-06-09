@@ -43,6 +43,7 @@ Firestore
 4. Query Data
   - [[Get Data|Firestore - Get Data]]
   - [[Get Realtime Updates|Firestore - Get Realtime Updates]]
+  - [[Perform Simple and Compound Queries|Firestore - Perform Simple and Compound Queries]]
   - [[Order and Limit Data |Firestore - Order and Limit Data]]
   - [[Paginate Data|Firestore - Paginate Data]]
 --- 
