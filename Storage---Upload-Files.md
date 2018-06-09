@@ -1,7 +1,5 @@
 > The contents of this page are based on the original [Firebase Documentation](https://firebase.google.com/docs/storage/ios/upload-files)
 
-### Upload Files
-
 Cloud Storage allows developers to quickly and easily upload files to a Google Cloud Storage bucket provided and managed by Firebase.
 
 >**Note:** By default, Cloud Storage buckets require Firebase Authentication to upload files. You can [change your Firebase 
