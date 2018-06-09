@@ -8,7 +8,7 @@ There are several ways to write data to Cloud Firestore:
  - Create an empty document with an automatically generated identifier, and assign data to it later.
 
 This guide explains how to use the set, add, or update individual documents in Cloud Firestore. 
-If you want to write data in bulk, see [Transactions and Batched Writes](#).
+If you want to write data in bulk, see [Transactions and Batched Writes](https://github.com/tuarua/Firebase-ANE/wiki/Firestore---Transactions-and-Batched-Writes).
 
 
 #### Set a document

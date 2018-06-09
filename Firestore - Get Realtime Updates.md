@@ -83,7 +83,7 @@ sanFran.removeSnapshotListener(onDocSnapshot); //Important!! use a stored var fo
 
 #### Handle listen errors
 A listen may occasionally fail — for example, due to security permissions, or if you tried to listen on an invalid query. 
-(Learn more about [valid and invalid queries](#) .) To handle these failures, you can provide an error callback when you 
+(Learn more about [valid and invalid queries](https://github.com/tuarua/Firebase-ANE/wiki/Firestore---Perform-Simple-and-Compound-Queries#compound-queries) .) To handle these failures, you can provide an error callback when you 
 attach your snapshot listener. After an error, the listener will not receive any more events, and there is no need 
 to detach your listener.
 

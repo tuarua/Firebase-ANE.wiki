@@ -4,7 +4,8 @@
 
 Cloud Firestore provides powerful query functionality for specifying which documents you want to retrieve from a 
 collection. These queries can also be used with either **getDocument()** or **addSnapshotListener()**, as described 
-in [Get Data]() and [Get Realtime Updates](#).
+in [Get Data](https://github.com/tuarua/Firebase-ANE/wiki/Firestore---Get-Data) 
+and [Get Realtime Updates](https://github.com/tuarua/Firebase-ANE/wiki/Firestore---Get-Realtime-Updates).
 
 #### Example data
 
