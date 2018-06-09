@@ -1,7 +1,5 @@
 > The contents of this page are based on the original [Firebase Documentation](https://firebase.google.com/docs/firestore/query-data/order-limit-data)
 
-### Order and limit data 
-
 Cloud Firestore provides powerful query functionality for specifying which documents you want to 
 retrieve from a collection. These queries can also be used with either **getDocument()** or **addSnapshotListener()**, 
 as described in Get Data.
