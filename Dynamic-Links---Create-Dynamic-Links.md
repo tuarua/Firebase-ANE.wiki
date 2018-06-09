@@ -23,7 +23,7 @@ To view and edit your app's settings, go to your Firebase project's Settings pag
    
    If the **details** field is empty, double-check that you specified your App ID prefix. Note that your App ID prefix may not be the same as your Team ID.
 
-#### Add Firebase to your app
+#### Add Dynamic Links to your app
 
 ````actionscript
 import com.tuarua.firebase.DynamicLinksANE;
