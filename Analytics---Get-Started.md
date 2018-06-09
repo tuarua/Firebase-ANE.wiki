@@ -1,7 +1,5 @@
 > The contents of this page are based on the original [Firebase Documentation](https://firebase.google.com/docs/analytics/ios/start)
 
-### Get Started with Google Analytics for Firebase
-
 Google Analytics for Firebase collects usage and behavior data for your app. The SDK logs two primary types of information:
 
  - Events: What is happening in your app, such as user actions, system events, or errors.
