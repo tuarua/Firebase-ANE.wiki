@@ -1,7 +1,5 @@
 > The contents of this page are based on the original [Firebase Documentation](https://firebase.google.com/docs/storage/ios/delete-files)
 
-### Delete Files
-
 Of course you can also delete files from Cloud Storage.
 
 >**Note:** By default, Cloud Storage buckets require Firebase Authentication to upload files. You can [change your Firebase 
