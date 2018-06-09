@@ -1,7 +1,5 @@
 > The contents of this page are based on the original [Firebase Documentation](https://firebase.google.com/docs/firestore/query-data/queries)
 
-### Paginate data with query cursors 
-
 With query cursors in Cloud Firestore, you can split data returned by a query into batches according to the parameters you define in your query.
 
 Query cursors define the start and end points for a query, allowing you to:
