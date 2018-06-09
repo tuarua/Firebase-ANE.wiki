@@ -1,7 +1,5 @@
 > The contents of this page are based on the original [Firebase Documentation](https://firebase.google.com/docs/perf-mon/automatic)
 
-### Firebase Performance Monitoring Automatic Traces 
-
 A **trace** is a report of performance data captured between two points in time in your app. When installed, the Performance Monitoring SDK automatically provides the following types of traces:
  - **App start** traces, which measure the time between when the user opens the app and when the app is responsive.
  - **Screen traces**, These are non-applicable to AIR.
