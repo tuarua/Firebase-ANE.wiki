@@ -1,7 +1,5 @@
 > The contents of this page are based on the original [Firebase Documentation](https://firebase.google.com/docs/firestore/quickstart)
 
-### Get Started with Cloud Firestore
-
 This quickstart shows you how to set up Cloud Firestore, add data, then view the data you just added in the Firebase console.
 
 #### Create a Cloud Firestore project
