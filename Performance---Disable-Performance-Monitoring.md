@@ -1,7 +1,5 @@
 > The contents of this page are based on the original [Firebase Documentation](https://firebase.google.com/docs/perf-mon/disable-sdk)
 
-### Disable the Firebase Performance Monitoring SDK 
-
 To let you users opt-in or opt-out of using Firebase Performance Monitoring, you might want to configure your app 
 so that you can enable and disable Performance Monitoring. You might also find this capability to be useful during app development and testing.
 
