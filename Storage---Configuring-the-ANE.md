@@ -39,4 +39,3 @@ As well as adding all the dependencies from Analytics the following are also req
     ...
 </extensions>
 `````
-
