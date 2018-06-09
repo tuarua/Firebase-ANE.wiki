@@ -41,11 +41,11 @@ Firestore
   - [[Transactions and Batched Writes|Firestore - Transactions and Batched Writes]]
   - [[Delete Data|Firestore - Delete Data]]
 4. Query Data
-  - [[Get Data|Get Data]]
-  - [[Get Realtime Updates|Get Realtime Updates]]
-  - [[Perform Simple and Compound Queries|Perform Simple and Compound Queries]]
-  - [[Order and Limit Data |Order and Limit Data]]
-  - [[Paginate Data|Paginate Data]]
+  - [[Get Data|Firestore - Get Data]]
+  - [[Get Realtime Updates|Firestore - Get Realtime Updates]]
+  - [[Perform Simple and Compound Queries|Firestore - Perform Simple and Compound Queries]]
+  - [[Order and Limit Data |Firestore - Order and Limit Data]]
+  - [[Paginate Data|Firestore - Paginate Data]]
 --- 
 
 
