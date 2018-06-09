@@ -1,7 +1,5 @@
 > The contents of this page are based on the original [Firebase Documentation](https://firebase.google.com/docs/perf-mon/)
 
-### Get Started with Firebase Performance Monitoring
-
 This guide shows you how to use Firebase Performance Monitoring with your app.
 
 #### Add Performance Monitoring to your app 
