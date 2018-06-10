@@ -6,7 +6,7 @@
 
 Project setup
 
-1. [[Configuring FirebaseANE|FirebaseANE - Configuring]]
+1. [[Configuring FirebaseANE|Configuring - FirebaseANE]]
 ---
 
 
