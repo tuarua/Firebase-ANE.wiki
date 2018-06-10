@@ -41,3 +41,5 @@ As well as adding all the dependencies from Analytics the following are also req
     ...
 </extensions>
 `````
+
+You will also need to package **gRPCCertificates.bundle** in the root when packaging your AIR app.

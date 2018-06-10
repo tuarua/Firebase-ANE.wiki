@@ -22,7 +22,7 @@ Check out the repo
 git clone https://github.com/tuarua/Firebase-ANE.git
 ````
 
-Change directory into the example folder eg
+Change directory into the _example_ folder eg
 
 ````bash
 cd /MyMac/dev/AIR/Firebase-ANE/example
