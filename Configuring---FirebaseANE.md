@@ -2,13 +2,19 @@
 
 Create your Android app in [Firebase Console](https://console.firebase.google.com) 
 
-Ensure you enter your AIR appId prefixed with **air** eg air.com.tuarua.firebaseane.example
+![https://raw.githubusercontent.com/wiki/tuarua/Firebase-ANE/images/firebase-project-screen-android.png](https://raw.githubusercontent.com/wiki/tuarua/Firebase-ANE/images/firebase-project-screen-android.png)
+
+>Ensure you enter your AIR appId prefixed with **air** eg air.com.tuarua.firebaseane.example
 
 Download and open **google-services.json** for reference
 
 Create the following file:
-
+ 
+````
 native_extension/ane/META-INF/ANE/Android-ARM/com.tuarua.firebase.FirebaseANE-res/values/values.xml
+````
+
+with the following contents:
 
 ````xml
 <?xml version="1.0" encoding="utf-8"?>
@@ -61,3 +67,5 @@ Ensure you enter your AIR appId with **NO air** prefix eg com.tuarua.firebaseane
 
 Download and copy **GoogleService-Info.plist** into the src folder of your project.
 You will need to package this file in the root when packaging your AIR app.
+
+![https://raw.githubusercontent.com/wiki/tuarua/Firebase-ANE/images/packaging.png](https://raw.githubusercontent.com/wiki/tuarua/Firebase-ANE/images/packaging.png)
