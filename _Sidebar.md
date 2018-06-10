@@ -6,7 +6,7 @@
 
 Project setup
 
-1. [[Introduction|Project setup - Introduction]]
+1. [[Configuring FirebaseANE|FirebaseANE - Configuring]]
 ---
 
 

@@ -101,7 +101,7 @@ You will also need to include the following in your app manifest. Update accordi
 
 ##### The ANE + Dependencies
 
-N.B. You must use a Mac to build an iOS app using this ANE. Windows is NOT supported.
+>N.B. You must use a **Mac** to build an **iOS** app using this ANE. Windows is **NOT** supported.
 
 The following are the required minimum ANEs for using Firebase.
 Regardless of which Firebase module(s) you choose to use your project must have the following:

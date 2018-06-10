@@ -1,1 +1,60 @@
-Welcome to the Firebase-ANE wiki!
+### Welcome to the Firebase-ANE wiki!
+
+>N.B. You must use a **Mac** to build an **iOS** app using these ANEs. Windows is **NOT** supported.
+
+### Prerequisites
+
+You will need
+
+- AIR 30
+- [wget](http://rudix.org/packages/wget.html) on Mac
+- Powershell on Windows
+- [7-Zip](https://www.7-zip.org/) on Windows
+
+
+#### Downloading Required Files
+
+Using Terminal on Mac | Command Prompt on Windows
+
+Check out the repo
+
+````bash
+git clone https://github.com/tuarua/Firebase-ANE.git
+````
+
+Change directory into the example folder eg
+
+````bash
+cd /MyMac/dev/AIR/Firebase-ANE/example
+````
+
+Run the _"get_dependencies"_ scripts for iOS
+
+````bash
+bash /MyMac/dev/AIR/Firebase-ANE/example/get_ios_dependencies.sh
+````
+
+Run the _"get_dependencies"_ scripts for Android
+
+````bash
+bash /MyMac/dev/AIR/Firebase-ANE/example/get_android_dependencies.sh
+````
+
+If using Windows for Android use Powershell
+
+````powershell
+PS get_android_dependencies.ps1
+````
+
+These scripts download the FirebaseANEs and dependencies. eg:
+
+ - example/ios_dependencies/*
+ - example/android_dependencies/com.google.firebase.firebase-firestore-17.0.1.ane
+ - native_extension/FirestoreANE/ane/FirestoreANE.ane
+ - native_extension/AnalyticsANE/ane/AnalyticsANE.ane
+ - etc ... 
+
+#### Modifications to the AIR SDK
+
+For iOS we need some additions to the AIRSDK. 
+Copy the files from **AIRSDK_additions** into the corresponding folders in your AIRSDK
