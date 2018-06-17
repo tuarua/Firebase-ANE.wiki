@@ -74,11 +74,11 @@ to send. You can also customize the image and deep link URL that get sent in the
 |deepLink|Email & SMS|Sets the link into your app that is sent with invitations. Specify this to share specific content with the recipient, or to otherwise present a custom experience when a user opens your app from an invitation.|
 |customImage|Email|Sets the URL of a custom image to include in email invitations. The image must be square and around 600x600 pixels. The image can be no larger than 4000x4000 pixels.|
 |callToActionText|Email|Sets the call-to-action text of the button rendered in email invitations. Cannot exceed 32 characters.|
-|emailHtmlContent|Email|**Android Only**: Sets the content of an email invitation. Set this to send rich HTML email invitations. Your HTML should include the placeholder string %%APPINVITE_LINK_PLACEHOLDER%%, which is replaced with the URL the recipient opens to accept the invitation. When you specify custom email messages, the setDescription, customImage, and callToActionText properties have no effect.|
-|emailSubject|Email|**Android Only**: Required if emailHtmlContent property is set. Sets the subject line of email invitations.|
+|emailHtmlContent|Email|**Android Only**: Sets the content of an email invitation. Set this to send rich HTML email invitations. Your HTML should include the placeholder string **%%APPINVITE_LINK_PLACEHOLDER%%**, which is replaced with the URL the recipient opens to accept the invitation. When you specify custom email messages, the **setDescription**, **customImage**, and **callToActionText** properties have no effect.|
+|emailSubject|Email|**Android Only**: Required if **emailHtmlContent** property is set. Sets the subject line of email invitations.|
 
 If you have another OS version of your app and you want to send an invitation that can be opened on Android in addition 
-to iOS, call setOtherPlatformsTargetApplication:targetApplication before you open the invitation. For example:
+to iOS, set the **otherPlatformClientId** property before you open the invitation. For example:
 
 ````actionscript
 invite.otherPlatformClientId = "com.example.myapp";
