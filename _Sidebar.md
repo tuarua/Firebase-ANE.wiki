@@ -42,6 +42,7 @@ Google Sign In
 Invites
 
 1. [[Configuring the ANE|Invites - Configuring the ANE]]
+2. [[Get Started|Invites - Get Started]]
 ---
 
 Firestore
