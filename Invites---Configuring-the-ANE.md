@@ -54,7 +54,7 @@ and [DynamicLinks](https://github.com/tuarua/Firebase-ANE/wiki/Dynamic-Links---C
 </extensions>
 `````
 
-You will also need to include the following in your app manifest. Update **_yourCustomScheme_** with your applications custom url scheme.
+You will also need to include the following in your app manifest.
 
 ````xml
 <InfoAdditions>
