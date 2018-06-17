@@ -44,3 +44,5 @@ Firstly, complete the _Configuring the ANE_ section for [Analytics](https://gith
 `````
 
 You will also need to package **gRPCCertificates.bundle** in the root when packaging your AIR app.
+
+![https://raw.githubusercontent.com/wiki/tuarua/Firebase-ANE/images/firestore-package.png](https://raw.githubusercontent.com/wiki/tuarua/Firebase-ANE/images/firestore-package.png)

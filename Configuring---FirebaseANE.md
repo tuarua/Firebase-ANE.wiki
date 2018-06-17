@@ -68,4 +68,12 @@ Ensure you enter your AIR appId with **NO air** prefix eg com.tuarua.firebaseane
 Download and copy **GoogleService-Info.plist** into the src folder of your project.
 You will need to package this file in the root when packaging your AIR app.
 
-![https://raw.githubusercontent.com/wiki/tuarua/Firebase-ANE/images/packaging.png](https://raw.githubusercontent.com/wiki/tuarua/Firebase-ANE/images/packaging.png)
+![https://raw.githubusercontent.com/wiki/tuarua/Firebase-ANE/images/plist.png](https://raw.githubusercontent.com/wiki/tuarua/Firebase-ANE/images/plist.png)
+
+### IDE Java Memory
+
+If you are including many FirebaseANEs (or many ANEs in general) you may get Memory errors from ADT when compiling your app.
+Ensure you are allocating a large enough JVM heap size:
+
+![https://raw.githubusercontent.com/wiki/tuarua/Firebase-ANE/images/heap-size.png](https://raw.githubusercontent.com/wiki/tuarua/Firebase-ANE/images/heap-size.png)
+

@@ -69,3 +69,5 @@ You will also need to include the following in your app manifest.
 
 You will also need to package **GoogleSignIn.bundle**, **GINInviteResources.bundle**, **GPPACLPickerResources.bundle** in 
 the root when packaging your AIR app.
+
+![https://raw.githubusercontent.com/wiki/tuarua/Firebase-ANE/images/invites-package.png](https://raw.githubusercontent.com/wiki/tuarua/Firebase-ANE/images/invites-package.png)
