@@ -9,37 +9,6 @@ on Firebase Dynamic Links, you must enable Firebase Dynamic Links to use Firebas
 3. Implement [Google Sign-In](https://github.com/tuarua/Firebase-ANE/wiki/Google-Sign-In---Configuring-the-ANE) in your 
 app. Users must be signed in with their Google Accounts to send invitations.
 
-#### Handle incoming app invites
-
-After you have configured your app, you must next enable your app to handle incoming app invites.
-
-When a user selects an incoming app invite on their device, if the user has not yet installed your app, they can 
-choose to install your app from its App Store page. When the user opens your app for the first time, it's 
-important for your app to provide a personalized onboarding experience to increase the likelihood they will become 
-an engaged, long-term user of your app. To help you do this, the InvitesANE provides the deeplink and invitation 
-ID associated with the app invite received by the user.
-
-````actionscript
-import com.tuarua.firebase.InvitesANE;
-import com.tuarua.firebase.invites.DynamicLinkResult;
-import com.tuarua.firebase.invites.DynamicLinkError;
-
-private var invites:InvitesANE;
-
-invites = InvitesANE.invites;
-invites.getDynamicLink(onGetDynamicLink);
-
-private function onGetDynamicLink(dynamicLinkResult:DynamicLinkResult, error:DynamicLinkError):void {
-    if (error) {
-        trace("Dynamic Link error: " + error.errorID + " : " + error.message);
-        return;
-    }
-    trace("Invitation Link: " + dynamicLinkResult.url
-            + "\nInvitation Id: " + dynamicLinkResult.invitationId);
-}
-
-````
-
 #### Enable your users to send app invites
 
 Now that your app is ready to handle incoming invites correctly, it is time to enable your app to send invitations 
@@ -62,7 +31,7 @@ invite.customImage = "https://www.google.com/images/branding/googlelogo/2x/googl
 invite.open();
 ````
 
-Customize the invitation
+##### Customize the invitation
 
 When you create the invitation dialog, you must specify the title of the invitation dialog and the invitation message 
 to send. You can also customize the image and deep link URL that get sent in the invitation, as in the example above.
@@ -94,4 +63,35 @@ private function onInviteSent(event:InvitesEvent):void {
         trace("Invite sent to: " + id);
     }
 }
+````
+
+#### Receive invitations
+
+After you have configured your app, you must next enable your app to handle incoming app invites.
+
+When a user selects an incoming app invite on their device, if the user has not yet installed your app, they can 
+choose to install your app from its App Store page. When the user opens your app for the first time, it's 
+important for your app to provide a personalized onboarding experience to increase the likelihood they will become 
+an engaged, long-term user of your app. To help you do this, the InvitesANE provides the deeplink and invitation 
+ID associated with the app invite received by the user.
+
+````actionscript
+import com.tuarua.firebase.InvitesANE;
+import com.tuarua.firebase.invites.DynamicLinkResult;
+import com.tuarua.firebase.invites.DynamicLinkError;
+
+private var invites:InvitesANE;
+
+invites = InvitesANE.invites;
+invites.getDynamicLink(onGetDynamicLink);
+
+private function onGetDynamicLink(dynamicLinkResult:DynamicLinkResult, error:DynamicLinkError):void {
+    if (error) {
+        trace("Dynamic Link error: " + error.errorID + " : " + error.message);
+        return;
+    }
+    trace("Invitation Link: " + dynamicLinkResult.url
+            + "\nInvitation Id: " + dynamicLinkResult.invitationId);
+}
+
 ````
