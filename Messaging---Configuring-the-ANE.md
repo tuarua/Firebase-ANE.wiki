@@ -2,7 +2,7 @@
 
 ##### The ANE + Dependencies
 
-As well as adding all the dependencies from Analytics the following are also required
+Firstly, complete the _Configuring the ANE_ section for [Analytics](https://github.com/tuarua/Firebase-ANE/wiki/Analytics---Configuring-the-ANE).
 
 ````xml
 <extensions>

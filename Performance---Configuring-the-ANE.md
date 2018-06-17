@@ -2,7 +2,7 @@
 
 ##### The ANE + Dependencies
 
-As well as adding all the dependencies from Analytics the following are also required
+Firstly, complete the _Configuring the ANE_ section for [Analytics](https://github.com/tuarua/Firebase-ANE/wiki/Analytics---Configuring-the-ANE).
 
 ````xml
 <extensions>
@@ -38,9 +38,9 @@ remembering to include the _**air.**_ prefix unless you are specifically removin
 
 ##### The ANE + Dependencies
 
-N.B. You must use a Mac to build an iOS app using this ANE. Windows is NOT supported.
+>N.B. You must use a **Mac** to build an **iOS** app using this ANE. Windows is **NOT** supported.
 
-As well as adding all the dependencies from Analytics the following are also required
+Firstly, complete the _Configuring the ANE_ section for [Analytics](https://github.com/tuarua/Firebase-ANE/wiki/Analytics---Configuring-the-ANE).
 
 ````xml
 <extensions>

@@ -2,12 +2,13 @@
 
 ##### The ANE + Dependencies
 
-As well as adding all the dependencies from Analytics the following are also required
+Firstly, complete the _Configuring the ANE_ section for [Analytics](https://github.com/tuarua/Firebase-ANE/wiki/Analytics---Configuring-the-ANE).
 
 ````xml
 <extensions>
     <extensionID>com.squareup.okhttp.okhttp</extensionID>
     <extensionID>com.google.guava.guava</extensionID>
+    <extensionID>android.arch.lifecycle.runtime</extensionID>
     <extensionID>com.google.firebase.firebase-firestore</extensionID>
     <extensionID>com.tuarua.firebase.FirestoreANE</extensionID>
     ...
@@ -33,7 +34,7 @@ You will also need to include the following in your app manifest. Update accordi
 
 >N.B. You must use a **Mac** to build an **iOS** app using this ANE. Windows is **NOT** supported.
 
-As well as adding all the dependencies from Analytics the following are also required
+Firstly, complete the _Configuring the ANE_ section for [Analytics](https://github.com/tuarua/Firebase-ANE/wiki/Analytics---Configuring-the-ANE).
 
 ````xml
 <extensions>

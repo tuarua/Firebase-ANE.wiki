@@ -34,6 +34,15 @@ Dynamic Links
 3. [[Receive Dynamic Links|Dynamic Links - Receive Dynamic Links]]
 ---
 
+Google Sign In
+
+1. [[Configuring the ANE|Google Sign In - Configuring the ANE]]
+---
+
+Invites
+
+1. [[Configuring the ANE|Invites - Configuring the ANE]]
+---
 
 Firestore
 
