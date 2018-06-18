@@ -37,6 +37,7 @@ Dynamic Links
 Google Sign In
 
 1. [[Configuring the ANE|Google Sign In - Configuring the ANE]]
+2. [[Get Started|Google Sign In - Get Started]]
 ---
 
 Invites

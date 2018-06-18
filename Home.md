@@ -58,3 +58,11 @@ These scripts download the FirebaseANEs and dependencies. eg:
 
 For iOS we need some additions to the AIRSDK. 
 Copy the files from **AIRSDK_additions** into the corresponding folders in your AIRSDK
+
+### IDE Java Memory
+
+If you are including many FirebaseANEs (or many ANEs in general) you may get Memory errors from ADT when compiling your app.
+Ensure you are allocating a large enough JVM heap size:
+
+![https://raw.githubusercontent.com/wiki/tuarua/Firebase-ANE/images/heap-size.png](https://raw.githubusercontent.com/wiki/tuarua/Firebase-ANE/images/heap-size.png)
+
