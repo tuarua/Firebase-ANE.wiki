@@ -54,6 +54,14 @@ These scripts download the FirebaseANEs and dependencies. eg:
  - native_extension/AnalyticsANE/ane/AnalyticsANE.ane
  - etc ... 
 
+#### iOS: Packaging Frameworks Dependencies
+
+The FirebaseANEs are written in Swift. We need to package the Swift libraries (along with a couple of dynamic frameworks) with our AIR app
+
+![https://raw.githubusercontent.com/wiki/tuarua/Firebase-ANE/images/frameworks-package.png](https://raw.githubusercontent.com/wiki/tuarua/Firebase-ANE/images/frameworks-package.png)
+
+To find out more about writing Swift based ANEs see [FreSwift](https://github.com/tuarua/Swift-IOS-ANE)
+
 #### Modifications to the AIR SDK
 
 For iOS we need some additions to the AIRSDK. 
