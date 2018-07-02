@@ -25,13 +25,13 @@ This quickstart shows you how to set up Cloud Firestore, add data, then view the
 
 Initialize an instance of Cloud Firestore:
 
-````actionscript
+```actionscript
 import com.tuarua.firebase.FirestoreANE;
 
 private var db:FirestoreANE;
 
 db = FirestoreANE.firestore;
-````
+```
 
 #### Add data
 
@@ -39,7 +39,7 @@ Cloud Firestore stores data in Documents, which are stored in Collections. Cloud
 
 Create a new collection and a document using the following example code.
 
-````actionscript
+```actionscript
 // Add a new document with a generated ID
 var ref:DocumentReference;
 ref = db.collection("users").addDocument({
@@ -53,11 +53,11 @@ ref = db.collection("users").addDocument({
         trace("Document added with ID: " + ref.id);
     }
 });
-````
+```
 
 Now add another document to the users collection. Notice that this document includes a key-value pair (middle name) that does not appear in the first document. Documents in a collection can contain different sets of information.
 
-````actionscript
+```actionscript
 // Add a second document with a generated ID.
 var ref:DocumentReference;
 ref = db.collection("users").addDocument({
@@ -72,7 +72,7 @@ ref = db.collection("users").addDocument({
         trace("Document added with ID: " + ref.id);
     }
 });
-````
+```
 
 #### Read data
 
@@ -80,7 +80,7 @@ To quickly verify that you've added data to Cloud Firestore, use the data viewer
 
 You can also use the **getDocuments** method to retrieve the entire collection.
 
-````actionscript
+```actionscript
 db.collection("users").getDocuments(function (snapshot:QuerySnapshot, error:FirestoreError):void {
     if (error) {
         trace("Error getting documents: " + error);
@@ -90,7 +90,7 @@ db.collection("users").getDocuments(function (snapshot:QuerySnapshot, error:Fire
         }
     }
 });
-````
+```
 
 #### Secure your data
 
@@ -101,7 +101,7 @@ Here are some basic rule sets you can use to get started. You can modify your se
 
 ##### Auth required
 
-````
+```
 // Allow read/write access on all documents to any user signed in to the application
 service cloud.firestore {
   match /databases/{database}/documents {
@@ -110,11 +110,11 @@ service cloud.firestore {
     }
   }
 }
-````
+```
 
 ##### Locked mode
 
-````
+```
 // Deny read/write access to all users under any conditions
 service cloud.firestore {
   match /databases/{database}/documents {
@@ -123,11 +123,11 @@ service cloud.firestore {
     }
   }
 }
-````
+```
 
 ##### Test mode
 
-````
+```
 // Allow read/write access to all users under any conditions
 // Warning: **NEVER** use this rule set in production; it allows
 // anyone to overwrite your entire database.
@@ -138,4 +138,4 @@ service cloud.firestore {
     }
   }
 }
-````
+```
