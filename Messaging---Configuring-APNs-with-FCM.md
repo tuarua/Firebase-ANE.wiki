@@ -57,6 +57,6 @@ To test your app while under development, you need a Provisioning Profile for de
 6. In the drop down menu, select the App ID you want to use, then click **Continue**.
 7. Select the iOS Development certificate of the App ID you have chosen in the previous step, then click **Continue**.
 8. Select the iOS devices that you want to include in the Provisioning Profile, then click **Continue**. Make sure to select all the devices you want to use for your testing.
-9. Input a name for this provisioning profile (e.g. Firebase Sample App Development Profile), then click **Generate**.
+9. Input a name for this provisioning profile (e.g. *Firebase Sample App Development Profile*), then click **Generate**.
 10. Click **Download** to save the Provisioning Profile to your Mac.
 11. Double-click the Provisioning Profile file to install it.

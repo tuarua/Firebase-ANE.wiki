@@ -5,7 +5,7 @@
 The following are the required minimum ANEs for using Firebase.
 Regardless of which Firebase module(s) you choose to use your project must have the following:
 
-````xml
+```xml
 <extensions>
     <extensionID>com.tuarua.frekotlin</extensionID>
     <extensionID>org.greenrobot.eventbus</extensionID>
@@ -19,11 +19,11 @@ Regardless of which Firebase module(s) you choose to use your project must have 
     
     ...
 </extensions>
-`````
+```
 
 You will also need to include the following in your app manifest. Update accordingly.
 
-````xml
+```xml
 <application android:enabled="true">
     <meta-data
         android:name="com.google.android.gms.version"
@@ -93,7 +93,7 @@ You will also need to include the following in your app manifest. Update accordi
     ...
     
 </application>
-`````
+```
 
 -------------
 
@@ -106,17 +106,17 @@ You will also need to include the following in your app manifest. Update accordi
 The following are the required minimum ANEs for using Firebase.
 Regardless of which Firebase module(s) you choose to use your project must have the following:
 
-````xml
+```xml
 <extensions>
     <extensionID>com.tuarua.firebase.FirebaseANE</extensionID>
     <extensionID>com.tuarua.firebase.AnalyticsANE</extensionID>
     ...
 </extensions>
-`````
+```
 
 You will also need to include the following in your app manifest.
 
-````xml
+```xml
 <InfoAdditions>
     <![CDATA[
         <key>MinimumOSVersion</key>
@@ -126,4 +126,4 @@ You will also need to include the following in your app manifest.
         ...
     ]]>
 </InfoAdditions>
-`````
+```

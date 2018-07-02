@@ -10,10 +10,10 @@ and [user properties](https://support.google.com/firebase/answer/6317486); you d
 
 #### Add Analytics to your app
 
-````actionscript
+```actionscript
 import com.tuarua.firebase.AnalyticsANE;
 analytics = AnalyticsANE.analytics;
-````
+```
 
 #### Log events
 
@@ -23,10 +23,10 @@ You can explore the predefined events and parameters in the **FirebaseAnalyticsE
 The following example demonstrates how to log a suggested **FirebaseAnalyticsEvent.SELECT_CONTENT** event to indicate 
 a user has clicked on a specific element in your app:
 
-````actionscript
+```actionscript
  var obj:Object = {};
 obj[FirebaseAnalyticsParam.ITEM_ID] = "abc";
 obj[FirebaseAnalyticsParam.ITEM_NAME] = "item name";
 obj[FirebaseAnalyticsParam.CONTENT_TYPE] = "image";
 analytics.logEvent(FirebaseAnalyticsEvent.SELECT_CONTENT, obj);
-````
+```

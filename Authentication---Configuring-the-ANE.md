@@ -4,22 +4,22 @@
 
 Firstly, complete the _Configuring the ANE_ section for [Analytics](https://github.com/tuarua/Firebase-ANE/wiki/Analytics---Configuring-the-ANE).
 
-````xml
+```xml
 <extensions>
     <extensionID>com.google.firebase.firebase-auth</extensionID>
     <extensionID>com.tuarua.firebase.AuthANE</extensionID>
     ...
 </extensions>
-`````
+```
 
 You will also need to include the following in your app manifest. Update accordingly.
 
-````xml
+```xml
 <manifest android:installLocation="auto">
     <uses-permission android:name="android.permission.INTERNET"/>
     ...
 </manifest>
-`````
+```
 
 -------------
 
@@ -31,9 +31,9 @@ You will also need to include the following in your app manifest. Update accordi
 
 Firstly, complete the _Configuring the ANE_ section for [Analytics](https://github.com/tuarua/Firebase-ANE/wiki/Analytics---Configuring-the-ANE).
 
-````xml
+```xml
 <extensions>
     <extensionID>com.tuarua.firebase.AuthANE</extensionID>
     ...
 </extensions>
-`````
+```
