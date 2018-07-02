@@ -68,6 +68,8 @@ Firestore
 Messaging
 
 1. [[Configuring the ANE|Messaging - Configuring the ANE]]
+2. [[Get Started|Messaging - Get Started]]
+3. [[Configuring APNs with FCM|Messaging - Configuring APNs with FCM]]
 --- 
 
 
