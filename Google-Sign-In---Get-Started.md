@@ -5,7 +5,8 @@ You can let your users authenticate with Firebase using their Google Accounts by
 #### Before you begin
 
 1. If you haven't yet connected your app to your Firebase project, do so from the [Firebase Console](https://console.firebase.google.com/).
-2. Enable Google Sign-In in the [Firebase Console](https://console.firebase.google.com/): 
+2. If you haven't yet specified your app's SHA-1 fingerprint, do so from the [Settings page](https://console.firebase.google.com/project/_/settings/general/) of the Firebase console. See [Authenticating Your Client](https://developers.google.com/android/guides/client-auth) for details on how to get your app's SHA-1 fingerprint. (Android only)
+3. Enable Google Sign-In in the [Firebase Console](https://console.firebase.google.com/): 
    - In the Firebase console, open the **Auth** section.
    - On the **Sign in method** tab, enable the **Google** sign-in method and click **Save**.
 
