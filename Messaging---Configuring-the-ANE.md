@@ -4,18 +4,18 @@
 
 Firstly, complete the _Configuring the ANE_ section for [Analytics](https://github.com/tuarua/Firebase-ANE/wiki/Analytics---Configuring-the-ANE).
 
-````xml
+```xml
 <extensions>
     <extensionID>com.tuarua.firebase.MessagingANE</extensionID>
     <extensionID>com.google.firebase.firebase-messaging</extensionID>
     ...
 </extensions>
-`````
+```
 
 You will also need to include the following in your app manifest. Update **_air.com.yourcompany.appid_** with your application Id,
 remembering to include the _**air.**_ prefix unless you are specifically removing it as part of your build options.
 
-````xml
+```xml
 <manifest android:installLocation="auto">
     <uses-permission android:name="android.permission.INTERNET"/>
      <uses-permission android:name="com.google.android.c2dm.permission.RECEIVE" />
@@ -36,7 +36,7 @@ remembering to include the _**air.**_ prefix unless you are specifically removin
     </application>
     
 </manifest>
-`````
+```
 
 -------------
 
@@ -48,16 +48,16 @@ remembering to include the _**air.**_ prefix unless you are specifically removin
 
 As well as adding all the dependencies from Analytics the following are also required
 
-````xml
+```xml
 <extensions>
     <extensionID>com.tuarua.firebase.MessagingANE</extensionID>
     ...
 </extensions>
-`````
+```
 
 You will also need to include the following in your app manifest.
 
-````xml
+```xml
 <InfoAdditions>
     <![CDATA[
         <key>UIBackgroundModes</key>
@@ -67,11 +67,12 @@ You will also need to include the following in your app manifest.
         ...
     ]]>
 </InfoAdditions>
-`````
+```
 
 Update **_XXXXXXXX_** with your Apple team identifier    
 Update **_com.yourcompany.appid_** with your application Id
-````xml
+
+```xml
 <Entitlements>
 <![CDATA[
     <key>keychain-access-groups</key>
@@ -88,4 +89,4 @@ Update **_com.yourcompany.appid_** with your application Id
     <string>development</string> // set to 'production' for non-development
     ]]>
  </Entitlements>
-`````
+```
