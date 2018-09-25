@@ -112,6 +112,29 @@ Crashlytics
 --- 
 
 
+MLKit
+
+1. [[Introduction| MLKit - Introduction]]
+2. [[Configuring the ANE|Vision - Configuring the ANE]]
+3. Text
+  - [[Overview|Vision Text - Overview]]
+  - [[Recognize Text|Vision Text - Recognize Text]]
+4. Detect faces
+  - [[Overview|Vision Faces - Overview]]
+  - [[Concepts|Vision Faces - Concepts]]
+  - [[Detect Faces|Vision Faces - Detect Faces]]
+5. Scan barcodes
+  - [[Overview|Vision Barcode - Overview]]
+  - [[Scan Barcodes|Vision Barcode - Scan Barcodes]]
+6. Label images
+  - [[Overview|Vision Label - Overview]]
+  - [[Label Images|Vision Label - Scan Barcodes]]
+7. Recognize landmarks
+  - [[Overview|Vision Landmarks - Overview]]
+  - [[Recognize Landmarks|Vision Landmarks - Recognize Landmarks]]
+  
+    
+--- 
 External Links
 
 - [Firebase Guides](https://firebase.google.com/docs/guides/)
