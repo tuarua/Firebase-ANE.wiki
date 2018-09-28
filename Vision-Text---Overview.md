@@ -1,3 +1,5 @@
+> The contents of this page are based on the original [Firebase Documentation](https://firebase.google.com/docs/ml-kit/recognize-text)
+
 With ML Kit's text recognition APIs, you can recognize text in any Latin-based language ([and more, with Cloud-based text recognition](https://cloud.google.com/vision/docs/languages)).
 
 Text recognition can automate tedious data entry for credit cards, receipts, and business cards, or help organize photos. With the Cloud-based API, you can extract text from documents, which you can use to increase accessibility or translate documents. Apps can even keep track of real-world objects, such as by reading the numbers on trains.
