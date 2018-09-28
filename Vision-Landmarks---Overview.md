@@ -6,4 +6,4 @@ When you pass an image to this API, you get the landmarks that were recognized i
 
 > This is a beta release of ML Kit for Firebase. This API might be changed in backward-incompatible ways and is not subject to any SLA or deprecation policy.
 
-#### Key capabilities
+### Key capabilities
