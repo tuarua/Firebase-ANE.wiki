@@ -16,7 +16,7 @@ You can use ML Kit to recognize well-known landmarks in an image.
 
 #### Configure the landmark detector
 
-By default, the Cloud detector uses the stable version of the model and returns up to 10 results. If you want to change either of these settings, specify them with a _**CloudDetectorOptions**_ object as in the following example:
+By default, the Cloud detector uses the stable version of the model and returns up to 10 results. If you want to change either of these settings, specify them with a `CloudDetectorOptions` object as in the following example:
 
 ```actionscript
 var options:CloudDetectorOptions = new CloudDetectorOptions();
@@ -24,7 +24,7 @@ options.modelType = CloudModelType.latest;
 options.maxResults = 20;
 ```
 
-In the next step, pass the _**CloudDetectorOptions**_ object when you create the Cloud detector object.
+In the next step, pass the `CloudDetectorOptions` object when you create the Cloud detector object.
 
 #### Run the landmark detector
 
