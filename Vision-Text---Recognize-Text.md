@@ -32,7 +32,7 @@ var textRecognizer:CloudDocumentRecognizer = vision.cloudTextRecognizer();
 
 // Or, to provide language hints to assist with language detection:
 // See https://cloud.google.com/vision/docs/languages for supported languages
-let options:CloudTextRecognizerOptions = CloudTextRecognizerOptions();
+var options:CloudTextRecognizerOptions = CloudTextRecognizerOptions();
 options.languageHints = new <String>["en", "hi"]
 var textRecognizer:CloudDocumentRecognizer = vision.cloudTextRecognizer(options)
 ```
