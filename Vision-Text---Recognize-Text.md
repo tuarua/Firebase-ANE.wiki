@@ -139,28 +139,28 @@ For example:
 
 ```actionscript
 var resultText:String = result.text;
-for each (var block:TextBlock in text.blocks) {
+for each (var block:DocumentTextBlock in text.blocks) {
     var blockText:String = block.text;
     var blockConfidence:Number = block.confidence;
     var blockRecognizedLanguages:Vector.<TextRecognizedLanguage> = block.recognizedLanguages;
     var blockBreak:TextRecognizedBreak = block.recognizedBreak;
     var blockCornerPoints = block.cornerPoints;
     var blockFrame:Rectangle = block.frame;
-    for each (var paragraph:TextParagraph in block.paragraphs) {
+    for each (var paragraph:DocumentTextParagraph in block.paragraphs) {
         var paragraphText:String = paragraph.text;
         var paragraphConfidence:Number = paragraph.confidence;
         var paragraphRecognizedLanguages:Vector.<TextRecognizedLanguage> = paragraph.recognizedLanguages;
         var paragraphBreak:TextRecognizedBreak = paragraph.recognizedBreak;
         var paragraphCornerPoints:Vector.<Point> = paragraph.cornerPoints;
         var paragraphFrame:Rectangle = paragraph.frame;
-        for each (var word:TextWord in paragraph.words) {
+        for each (var word:DocumentTextWord in paragraph.words) {
             var wordText:String = word.text;
             var wordConfidence:Number = word.confidence;
             var wordRecognizedLanguages:Vector.<TextRecognizedLanguage> = word.recognizedLanguages;
             var wordBreak:TextRecognizedBreak = word.recognizedBreak;
             var wordCornerPoints:Vector.<Point> = word.cornerPoints;
             var wordFrame:Rectangle = word.frame;
-            for each (var symbol:TextSymbol in word.symbols) {
+            for each (var symbol:DocumentTextSymbol in word.symbols) {
                 var symbolText = symbol.text;
                 var symbolConfidence:Number = symbol.confidence;
                 var symbolRecognizedLanguages:Vector.<TextRecognizedLanguage> = symbol.recognizedLanguages;
