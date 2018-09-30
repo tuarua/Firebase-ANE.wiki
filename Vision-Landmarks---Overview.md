@@ -22,11 +22,11 @@ ML Kit makes it easy to apply ML techniques in your apps by bringing Google's ML
 
 |Feature|On-device|Cloud|
 |:------|:------|:------|
-|Text recognition|✓|✓|
-|Face detection|✓||
-|Barcode scanning|✓||
-|Image labeling|✓|✓|
-|Landmark recognition||✓|
+|[Text recognition](https://github.com/tuarua/Firebase-ANE/wiki/Vision-Text---Overview)|✓|✓|
+|[Face detection](https://github.com/tuarua/Firebase-ANE/wiki/Vision-Faces---Overview)|✓||
+|[Barcode scanning](https://github.com/tuarua/Firebase-ANE/wiki/Vision-Barcode---Overview)|✓||
+|[Image labeling](https://github.com/tuarua/Firebase-ANE/wiki/Vision-Label---Overview)|✓|✓|
+|[Landmark recognition](https://github.com/tuarua/Firebase-ANE/wiki/Vision-Landmarks---Overview)||✓|
 |Custom model inference|✓||
 
 > Use of ML Kit to access Cloud ML functionality is subject to the [Google Cloud Platform License Agreement](https://cloud.google.com/terms/) and [Service Specific Terms](https://cloud.google.com/terms/service-terms), and billed accordingly. For billing information, see the Firebase [Pricing](https://firebase.google.com/pricing) page.
