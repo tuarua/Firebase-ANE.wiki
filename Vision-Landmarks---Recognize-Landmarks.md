@@ -27,3 +27,53 @@ options.maxResults = 20;
 In the next step, pass the _**CloudDetectorOptions**_ object when you create the Cloud detector object.
 
 #### Run the landmark detector
+
+To recognize landmarks in an image, pass the image as a Bitmapdata to the CloudLandmarkDetector's detect() method:
+
+1. Get an instance of CloudLandmarkDetector:
+```actionscript
+var vision:VisionANE = VisionANE.vision;
+var cloudDetector: CloudLandmarkDetector = vision.cloudLandmarkDetector(options);
+// Or, to use the default settings:
+// var cloudDetector = vision.cloudLandmarkDetector();
+```
+2. Create a VisionImage object using a Bitmapdata.
+```actionscript
+var visionImage:VisionImage = new VisionImage(bmpLandmarkImage.bitmapData);
+```
+3. Then, pass the image to the detect() method:
+```actionscript
+cloudLandmarkDetector.detect(visionImage, function (landmarks:Vector.<CloudLandmark>, error:LandmarkError):void {
+    if (error) {
+        // ...
+        return;
+    }
+    // Recognized landmarks
+    // ...
+}
+```
+
+#### Get information about the recognized landmarks
+
+If landmark recognition succeeds, an array of CloudLandmark objects will be passed to the completion handler. From each object, you can get information about a landmark recognized in the image.
+For example:
+
+```actionscript
+for each (var landmark:CloudLandmark in landmarks) {
+    var landmarkDesc:String = landmark.landmark;
+    var boundingPoly:Retangle = landmark.frame;
+    var entityId:String = landmark.entityId;
+
+    // A landmark can have multiple locations: for example, the location the image
+    // was taken, and the location of the landmark depicted.
+    for each (var location:LatitudeLongitude in landmark.locations) {
+        var latitude:Number = location.latitude
+        var longitude:Number = location.longitude
+    }
+    var confidence:Number = landmark.confidence
+}
+```
+
+#### Next steps
+
+Before you deploy to production an app that uses a Cloud API, you should take some additional steps to [prevent and mitigate the effect of unauthorized API access](https://firebase.google.com/docs/ml-kit/ios/secure-api-key).
