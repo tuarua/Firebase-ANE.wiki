@@ -12,7 +12,7 @@ Image labeling gives you insight into the content of images. When you use the AP
 | Label coverage| 400+ labels that cover the most commonly-found concepts in photos. See below. | 10,000+ labels in many categories. See below. <br /><br />Also, try the Cloud Vision API demo to see what labels can be found for an image you provide. |
 | Knowledge Graph entity ID support| ✓ | ✓ |
 
-Example on-device labels
+#### Example on-device labels
 
 The device-based API supports 400+ labels, such as the following examples:
 
@@ -25,7 +25,7 @@ The device-based API supports 400+ labels, such as the following examples:
 | Plants |**Flower<br />Fruit<br />Vegetable**|
 | Places |**Beach<br />Lake<br />Mountain**|
 
-Example cloud labels
+#### Example cloud labels
 
 The cloud-based API supports 10,000+ labels, such as the following examples:
 
