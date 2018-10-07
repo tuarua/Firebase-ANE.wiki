@@ -18,5 +18,24 @@ ML Kit makes it easy to apply ML techniques in your apps by bringing [Google's M
 
 #### What features are available on device or in the cloud?
 
+| Feature |On-device| Cloud |
+|:------|:------:|:------:|
+| [Text recognition](https://github.com/tuarua/Firebase-ANE/wiki/Vision-Text---Overview) |✓|✓|
+| [Face detection](https://github.com/tuarua/Firebase-ANE/wiki/Vision-Faces---Overview) |✓||
+| [Barcode scanning](https://github.com/tuarua/Firebase-ANE/wiki/Vision-Barcode---Overview) |✓||
+| [Image labeling](https://github.com/tuarua/Firebase-ANE/wiki/Vision-Label---Overview) |✓|✓|
+| [Landmark recognition](https://github.com/tuarua/Firebase-ANE/wiki/Vision-Landmarks---Overview) ||✓|
+| Custom model inference |✓||
+
+<br />
+
+> Use of ML Kit to access Cloud ML functionality is subject to the Google Cloud Platform License Agreement and Service Specific Terms, and billed accordingly. For billing information, see the Firebase Pricing page.
+
+### Implementation path
+
 |||
 |:------|:------|
+|1. Integrate the SDK|Quickly include the SDK using AIR|
+|2. Prepare input data|For example, if you're using a vision feature, capture an image from the camera and generate the necessary metadata such as image rotation, or prompt the user to select a photo from their gallery.|
+|3. Apply the ML model to your data|By applying the ML model to your data, you generate insights such as the emotional state of detected faces or the objects and concepts that were recognized in the image, depending on the feature you used. Use these insights to power features in your app like photo embellishment, automatic metadata generation, or whatever else you can imagine.|
+	
