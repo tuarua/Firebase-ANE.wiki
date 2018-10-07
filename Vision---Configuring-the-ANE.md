@@ -4,7 +4,7 @@
 
 Firstly, complete the _Configuring the ANE_ section for [Analytics](https://github.com/tuarua/Firebase-ANE/wiki/Analytics---Configuring-the-ANE).
 
-The following are the lists of Extensions for the full set of Vision components. Delete entries not required.
+_The following are the lists of Extensions for the full set of Vision components. Delete entries not required._
 
 ```xml
 <extensions>
@@ -71,3 +71,42 @@ You will also need to include the following in your app manifest.
 `````
 
 -------------
+
+## iOS
+
+##### The ANE + Dependencies
+
+>N.B. You must use a **Mac** to build an **iOS** app using this ANE. Windows is **NOT** supported.
+
+Firstly, complete the _Configuring the ANE_ section for [Analytics](https://github.com/tuarua/Firebase-ANE/wiki/Analytics---Configuring-the-ANE).
+
+_The following are the lists of Extensions for the full set of Vision components. Delete entries not required._
+
+````xml
+<extensions>
+    <extensionID>com.tuarua.firebase.VisionANE</extensionID>
+    <extensionID>com.tuarua.firebase.VisionBarcodeANE</extensionID>
+    <extensionID>com.tuarua.firebase.VisionFaceANE</extensionID>
+    <extensionID>com.tuarua.firebase.VisionTextANE</extensionID>
+    <extensionID>com.tuarua.firebase.VisionCloudTextANE</extensionID>
+    <extensionID>com.tuarua.firebase.VisionCloudDocumentANE</extensionID>
+    <extensionID>com.tuarua.firebase.VisionLabelANE</extensionID>
+    <extensionID>com.tuarua.firebase.VisionCloudLabelANE</extensionID>
+    <extensionID>com.tuarua.firebase.VisionLandmarkANE</extensionID>
+    ...
+</extensions>
+`````
+
+You will also need to include the following in your app manifest. Update **_yourCustomScheme_** with your applications custom url scheme.
+
+````xml
+<InfoAdditions>
+    <![CDATA[
+        <key>NSCameraUsageDescription</key>
+        <string>You need to allow camera to use VisionANE Sample</string>
+        ...
+    ]]>
+</InfoAdditions>
+`````
+
+You will also need to package **GoogleMVFaceDetectorResources.bundle** and **GoogleMVTextDetectorResources.bundle** in the root when packaging your AIR app if using Face and Text respectively.
