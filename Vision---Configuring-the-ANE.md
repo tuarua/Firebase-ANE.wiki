@@ -3,3 +3,71 @@
 ##### The ANE + Dependencies
 
 Firstly, complete the _Configuring the ANE_ section for [Analytics](https://github.com/tuarua/Firebase-ANE/wiki/Analytics---Configuring-the-ANE).
+
+The following are the lists of Extensions for the full set of Vision components. Delete entries not required.
+
+```xml
+<extensions>
+    <extensionID>org.jetbrains.kotlinx.kotlinx-coroutines-android</extensionID>
+    <extensionID>com.google.android.gms.play-services-vision-image-label</extensionID>
+    <extensionID>com.google.firebase.firebase-ml-vision</extensionID>
+    <extensionID>com.tuarua.firebase.VisionANE</extensionID>
+    <extensionID>com.tuarua.firebase.VisionBarcodeANE</extensionID>
+    <extensionID>com.tuarua.firebase.VisionFaceANE</extensionID>
+    <extensionID>com.tuarua.firebase.VisionTextANE</extensionID>
+    <extensionID>com.tuarua.firebase.VisionCloudTextANE</extensionID>
+    <extensionID>com.tuarua.firebase.VisionCloudDocumentANE</extensionID>
+    <extensionID>com.tuarua.firebase.VisionLabelANE</extensionID>
+    <extensionID>com.tuarua.firebase.VisionCloudLabelANE</extensionID>
+    <extensionID>com.tuarua.firebase.VisionLandmarkANE</extensionID>
+    
+    ...
+</extensions>
+```
+
+You will also need to include the following in your app manifest.
+
+````xml
+<manifest android:installLocation="auto">
+    <uses-sdk android:minSdkVersion="19" android:targetSdkVersion="27" />
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.CAMERA" />
+    ...
+    <!-- If using Barcode and Camera input -->
+    <uses-feature android:name="android.hardware.camera" android:required="false"  />
+    <uses-feature android:name="android.hardware.camera.autofocus" />
+    <uses-feature android:glEsVersion="0x00020000" android:required="true"/>
+    <!--  -->
+    <application android:enabled="true">
+        <meta-data
+            android:name="com.google.firebase.ml.vision.DEPENDENCIES"
+            android:value="face,barcode,text,label" />
+            <!-- To use multiple models: android:value="face,model2,model3" -->
+
+        <!-- If using Barcode and Camera input -->
+        <activity
+            android:name="com.tuarua.firebase.camerapreview.CameraPreviewActivity"
+            android:hardwareAccelerated="true"
+            android:theme="@android:style/Theme.Translucent.NoTitleBar.Fullscreen" />
+
+        <activity android:name="com.tuarua.firebase.vision.PermissionActivity"
+            android:theme="@android:style/Theme.Translucent.NoTitleBar.Fullscreen" />
+
+        <activity android:name="com.tuarua.firebase.vision.LivePreviewActivity"
+            android:theme="@android:style/Theme.Translucent.NoTitleBar.Fullscreen" />
+        <!--  -->
+        <activity android:excludeFromRecents="false" android:hardwareAccelerated="true">
+           <intent-filter>
+               <action android:name="android.intent.action.MAIN"/>
+               <category android:name="android.intent.category.LAUNCHER"/>
+           </intent-filter>
+        </activity>
+        ...
+    </application>
+    
+</manifest>
+`````
+
+-------------
