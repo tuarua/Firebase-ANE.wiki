@@ -161,7 +161,7 @@ for each (var block:DocumentTextBlock in text.blocks) {
             var wordCornerPoints:Vector.<Point> = word.cornerPoints;
             var wordFrame:Rectangle = word.frame;
             for each (var symbol:DocumentTextSymbol in word.symbols) {
-                var symbolText = symbol.text;
+                var symbolText:String = symbol.text;
                 var symbolConfidence:Number = symbol.confidence;
                 var symbolRecognizedLanguages:Vector.<TextRecognizedLanguage> = symbol.recognizedLanguages;
                 var symbolBreak:TextRecognizedBreak = symbol.recognizedBreak;
