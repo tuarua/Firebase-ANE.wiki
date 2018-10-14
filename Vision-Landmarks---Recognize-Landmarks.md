@@ -28,7 +28,7 @@ In the next step, pass the `CloudDetectorOptions` object when you create the Clo
 
 #### Run the landmark detector
 
-To recognize landmarks in an image, pass the image as a Bitmapdata to the CloudLandmarkDetector's detect() method:
+To recognize landmarks in an image, pass the image as a Bitmapdata to the `CloudLandmarkDetector`'s `detect()` method:
 
 1. Get an instance of CloudLandmarkDetector:
 ```actionscript
