@@ -9,7 +9,6 @@ For example, to detect only Aztec code and QR codes, build a `BarcodeDetectorOpt
 
 ```actionscript
 var options:BarcodeDetectorOptions = new BarcodeDetectorOptions();
-ViewController.swift
 ```
 
 The following formats are supported:
