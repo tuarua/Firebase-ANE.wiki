@@ -54,3 +54,30 @@ barcodeDetector.detect(visionImage,
     // ...
 });
 ```
+
+### Get information from barcodes
+
+If the barcode recognition operation succeeds, the detector returns an array of VisionBarcode objects. Each VisionBarcode object represents a barcode that was detected in the image. For each barcode, you can get its bounding coordinates in the input image, as well as the raw data encoded by the barcode. Also, if the barcode detector was able to determine the type of data encoded by the barcode, you can get an object containing parsed data.
+
+For example:
+```actionscript
+for each (var barcode:Barcode in features) {
+    var corners:Vector.<Point> = barcode.cornerPoints;
+    var displayValue:String = barcode.displayValue;
+    var rawValue:String = barcode.rawValue;
+    var valueType:int = barcode.valueType;
+    switch (valueType) {
+        case 9: // wifi
+            var ssid:String = barcode.wifi.ssid;
+            var password:String = barcode.wifi.password;
+            var encryptionType:int = barcode.wifi.type;
+            break;
+        case 8: // url
+            var title:String = barcode.url.title;
+            var url:String = barcode.url.url;
+        default:
+            // See API reference for all supported value types
+        }
+    }
+}
+```
