@@ -28,6 +28,7 @@ with the following contents:
     <string name="google_crash_reporting_api_key" translatable="false">[JSON current_key]</string>
     <string name="google_storage_bucket" translatable="false">[JSON storage_bucket]</string>
     <string name="project_id" translatable="false">[JSON project_id]</string>
+    <!-- Optional. Comment out if your Firebase Account is not linked to Google Analytics -->
     <string name="ga_trackingId" translatable="false">[JSON tracking_id]</string>
 </resources>
 ````
