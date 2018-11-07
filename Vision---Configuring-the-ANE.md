@@ -89,7 +89,7 @@ _The following are the lists of Extensions for the full set of Vision components
 </extensions>
 `````
 
-You will also need to include the following in your app manifest. Update **_yourCustomScheme_** with your applications custom url scheme.
+You will also need to include the following in your app manifest.
 
 ````xml
 <InfoAdditions>
