@@ -4,12 +4,12 @@ You can listen to a document with the **addSnapshotListener()** method. An initi
 creates a document snapshot immediately with the current contents of the single document. 
 Then, each time the contents change, another call updates the document snapshot.
 
-````actionscript
+```actionscript
 db.collection("cities").document("SF").addSnapshotListener(onDocSnapshot);
 private function onDocSnapshot(document:DocumentSnapshot, error:FirestoreError, realtime:Boolean):void {
 
 }
-````
+```
 
 #### Events for local changes
 Local writes in your app will invoke snapshot listeners immediately. This is because of an important feature 
@@ -20,7 +20,7 @@ Retrieved documents have a **metadata.hasPendingWrites** property that indicates
 that haven't been written to the backend yet. You can use this property to determine the source of events received 
 by your snapshot listener:
 
-````actionscript
+```actionscript
 db.collection("cities").document("SF").addSnapshotListener(onDocSnapshot);
 private function onDocSnapshot(document:DocumentSnapshot, error:FirestoreError, realtime:Boolean):void {
     if (error) {
@@ -31,7 +31,7 @@ private function onDocSnapshot(document:DocumentSnapshot, error:FirestoreError, 
         trace("data source: " + source);
     }
 }
-````
+```
 
 #### View changes between snapshots
 
@@ -39,7 +39,7 @@ It is often useful to see the actual changes to query results between query snap
 the entire query snapshot. For example, you may want to maintain a cache as individual documents are added, 
 removed, and modified.
 
-````actionscript
+```actionscript
 db.collection("cities").document("SF").addSnapshotListener(onDocSnapshot);
 private function onDocSnapshot(document:DocumentSnapshot, error:FirestoreError, realtime:Boolean):void {
     if (error) {
@@ -59,7 +59,7 @@ private function onDocSnapshot(document:DocumentSnapshot, error:FirestoreError, 
         }
     }
 }
-````
+```
 
 >**Important:** The first query snapshot contains **added** events for all existing documents that match the query. 
 This is because you're getting a set of changes that bring your query snapshot current with the initial state of 
@@ -75,9 +75,9 @@ client has caught up with the server's state.
 When you are no longer interested in listening to your data, you must detach your listener so that your event callbacks stop getting called. 
 This allows the client to stop using bandwidth to receive updates. 
 
-````actionscript
+```actionscript
 sanFran.removeSnapshotListener(onDocSnapshot); //Important!! use a stored var for the DocumentReference
-````
+```
 
 #### Handle listen errors
 A listen may occasionally fail — for example, due to security permissions, or if you tried to listen on an invalid query. 
@@ -85,11 +85,11 @@ A listen may occasionally fail — for example, due to security permissions, or 
 attach your snapshot listener. After an error, the listener will not receive any more events, and there is no need 
 to detach your listener.
 
-````actionscript
+```actionscript
 db.collection("cities").document("SF").addSnapshotListener(onDocSnapshot);
 private function onDocSnapshot(document:DocumentSnapshot, error:FirestoreError, realtime:Boolean):void {
     if (error) {
         trace("Error retreiving collection: " + error);
     }
 }
-````
+```
