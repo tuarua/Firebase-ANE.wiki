@@ -67,6 +67,10 @@ To find out more about writing Swift based ANEs see [FreSwift](https://github.co
 For iOS we need some additions to the AIRSDK. 
 Copy the files from **AIRSDK_additions** into the corresponding folders in your AIRSDK
 
+adt.jar is from AIR31 with hot-fix applied for entitlements bug which occurs when submitting to the app-store.
+
+See https://forums.adobe.com/message/10756033#10756033 for more details.
+
 #### IDE Java Memory
 
 If you are including many FirebaseANEs (or many ANEs in general) you may get Memory errors from ADT when compiling your app.
