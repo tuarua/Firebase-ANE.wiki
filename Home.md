@@ -6,7 +6,7 @@
 
 You will need
 
-- AIR 30
+- AIR 31
 - [wget](http://rudix.org/packages/wget.html) on Mac
 - Powershell on Windows
 - [7-Zip](https://www.7-zip.org/) on Windows
