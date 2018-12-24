@@ -65,6 +65,7 @@ To find out more about writing Swift based ANEs see [FreSwift](https://github.co
 #### Modifications to the AIR SDK
 
 For iOS we need some additions to the AIRSDK. 
+
 Copy the files from **AIRSDK_additions** into the corresponding folders in your AIRSDK.
 
 #### IDE Java Memory
