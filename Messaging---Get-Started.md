@@ -57,3 +57,5 @@ private function onTokenRefreshed(event:MessagingEvent):void {
 ![https://raw.githubusercontent.com/wiki/tuarua/Firebase-ANE/images/postman2.png](https://raw.githubusercontent.com/wiki/tuarua/Firebase-ANE/images/postman2.png)
 
 - Click Send
+
+See this link for all possible keys in the payloads: [https://firebase.google.com/docs/cloud-messaging/http-server-ref#notification-payload-support](https://firebase.google.com/docs/cloud-messaging/http-server-ref#notification-payload-support)
