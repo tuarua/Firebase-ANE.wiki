@@ -44,3 +44,16 @@ private function onTokenRefreshed(event:MessagingEvent):void {
 }
 
 ```
+
+#### Sending test message with Postman
+
+- Import `native_extension/MessagingANE/Firebase.postman_collection.json` into Postman
+- Update [KEY SERVER ID] value with *Project Settings > Cloud Messaging > Server Key* from the [Firebase Console](https://console.firebase.google.com) 
+
+![https://raw.githubusercontent.com/wiki/tuarua/Firebase-ANE/images/postman1.png](https://raw.githubusercontent.com/wiki/tuarua/Firebase-ANE/images/postman1.png)
+
+- Update [YOUR FCM TOKEN] value with the latest FCM Token
+
+![https://raw.githubusercontent.com/wiki/tuarua/Firebase-ANE/images/postman2.png](https://raw.githubusercontent.com/wiki/tuarua/Firebase-ANE/images/postman2.png)
+
+- Click Send
