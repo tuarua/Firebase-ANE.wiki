@@ -62,11 +62,14 @@ The iOS FirebaseANEs are written in Swift. We need to package the Swift librarie
 
 To find out more about writing Swift based ANEs see [FreSwift](https://github.com/tuarua/Swift-IOS-ANE)
 
-#### Modifications to the AIR SDK
+### Modifications to AIR SDK
 
-For iOS we need some additions to the AIRSDK. 
+We need to patch some files in AIR SDK. 
 
-Copy the files from **AIRSDK_additions** into the corresponding folders in your AIRSDK.
+1. Copy the files from **AIRSDK_additions** into the corresponding folders in your AIRSDK.
+2. Delete ld64 in your AIR SDK from `/lib/aot/bin/ld64/ld64`
+3. in Terminal:
+`ln -s /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld /PATH/TO/YOUR/AIRSDK_32/lib/aot/bin/ld64/ld64` 
 
 #### IDE Java Memory
 
