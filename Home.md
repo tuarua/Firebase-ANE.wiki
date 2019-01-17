@@ -19,33 +19,33 @@ Using Terminal on Mac | Command Prompt on Windows
 
 Check out the repo
 
-````bash
+```bash
 git clone https://github.com/tuarua/Firebase-ANE.git
-````
+```
 
 Change directory into the _example_ folder eg
 
-````bash
+```bash
 cd /MyMac/dev/AIR/Firebase-ANE/example
-````
+```
 
 Run the _"get_dependencies"_ scripts for iOS
 
-````bash
+```bash
 bash /MyMac/dev/AIR/Firebase-ANE/example/get_ios_dependencies.sh
-````
+```
 
 Run the _"get_dependencies"_ scripts for Android
 
-````bash
+```bash
 bash /MyMac/dev/AIR/Firebase-ANE/example/get_android_dependencies.sh
-````
+```
 
 If using Windows for Android use Powershell
 
-````powershell
+```powershell
 PS get_android_dependencies.ps1
-````
+```
 
 These scripts download the FirebaseANEs and dependencies. eg:
 
@@ -63,7 +63,7 @@ The iOS FirebaseANEs are written in Swift. We need to package the Swift librarie
 
 To find out more about writing Swift based ANEs see [FreSwift](https://github.com/tuarua/Swift-IOS-ANE)
 
-### Modifications to AIR SDK
+#### Modifications to AIR SDK
 
 We need to patch some files in AIR SDK. 
 
