@@ -7,6 +7,7 @@
 You will need
 
 - AIR 32
+- Xcode 10.1
 - [wget](http://rudix.org/packages/wget.html) on Mac
 - Powershell on Windows
 - [7-Zip](https://www.7-zip.org/) on Windows
