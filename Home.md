@@ -67,10 +67,8 @@ To find out more about writing Swift based ANEs see [FreSwift](https://github.co
 
 We need to patch some files in AIR SDK. 
 
-1. Copy the files from **AIRSDK_additions** into the corresponding folders in your AIRSDK.
-2. Delete ld64 in your AIR SDK from `/lib/aot/bin/ld64/ld64`
-3. in Terminal:
-`ln -s /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld /PATH/TO/YOUR/AIRSDK_32/lib/aot/bin/ld64/ld64` 
+1. Delete ld64 in your AIR SDK from `/lib/aot/bin/ld64/ld64`
+2. Copy the files from **AIRSDK_additions** into the corresponding folders in your AIRSDK.
 
 #### IDE Java Memory
 
