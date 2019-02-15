@@ -6,7 +6,7 @@
 
 You will need
 
-- AIR 32
+- AIR 32.0.0.103 or greater
 - Xcode 10.1
 - [wget](http://rudix.org/packages/wget.html) on Mac
 - Powershell on Windows
@@ -67,8 +67,7 @@ To find out more about writing Swift based ANEs see [FreSwift](https://github.co
 
 We need to patch some files in AIR SDK. 
 
-1. Delete ld64 in your AIR SDK from `/lib/aot/bin/ld64/ld64`
-2. Copy the files from **AIRSDK_additions** into the corresponding folders in your AIRSDK.
+- Copy the files from **AIRSDK_additions** into the corresponding folders in your AIRSDK.
 
 #### IDE Java Memory
 
