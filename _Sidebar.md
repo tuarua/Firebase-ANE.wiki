@@ -134,7 +134,7 @@ MLKit
   - [[Recognize Landmarks|Vision Landmarks - Recognize Landmarks]]
 8. Natural Language
 - [[Overview|Language Identification - Overview]]
-- [[Natural Language|Language Identification - Identify the language of text]]
+- [[Natural Language|Identify the language of text]]
 9. Custom Models
 - [[Overview|Custom Models - Overview]]
   
@@ -144,5 +144,4 @@ External Links
 
 - [Firebase Guides](https://firebase.google.com/docs/guides/)
 - [Firebase Console](https://firebase.google.com/console/)
-
 
