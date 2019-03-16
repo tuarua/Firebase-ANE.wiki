@@ -132,6 +132,11 @@ MLKit
 7. Recognize landmarks
   - [[Overview|Vision Landmarks - Overview]]
   - [[Recognize Landmarks|Vision Landmarks - Recognize Landmarks]]
+8. Natural Language
+- [[Overview|Language Identification - Overview]]
+- [[Natural Language|Language Identification - Identify the language of text]]
+9. Custom Models
+- [[Overview|Custom Models - Overview]]
   
     
 --- 
