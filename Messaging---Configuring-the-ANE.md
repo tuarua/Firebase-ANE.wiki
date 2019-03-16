@@ -28,11 +28,6 @@ remembering to include the _**air.**_ prefix unless you are specifically removin
                 <action android:name="com.google.firebase.MESSAGING_EVENT"/>
             </intent-filter>
         </service>
-        <service android:name="com.tuarua.firebase.messaging.InstanceIDService">
-            <intent-filter>
-                <action android:name="com.google.firebase.INSTANCE_ID_EVENT"/>
-            </intent-filter>
-        </service>
     </application>
     
 </manifest>
