@@ -8,9 +8,19 @@ _The following are the lists of Extensions for the full set of Vision components
 
 ```xml
 <extensions>
+    <extensionID>com.tuarua.frekotlin</extensionID>
     <extensionID>org.jetbrains.kotlinx.kotlinx-coroutines-android</extensionID>
+    <extensionID>org.greenrobot.eventbus</extensionID>
+    <extensionID>com.google.code.gson.gson</extensionID>
+    <extensionID>com.android.support.support-v4</extensionID>
+    <extensionID>com.google.android.gms.play-services-base</extensionID>
     <extensionID>com.google.android.gms.play-services-vision-image-label</extensionID>
+    <extensionID>com.google.firebase.firebase-analytics</extensionID>
+    <extensionID>com.google.firebase.firebase-iid</extensionID>
     <extensionID>com.google.firebase.firebase-ml-vision</extensionID>
+    <extensionID>com.google.firebase.firebase-ml-natural-language</extensionID>
+    <extensionID>com.google.firebase.firebase-ml-vision-face-model</extensionID>
+    <extensionID>com.google.firebase.firebase-ml-model-interpreter</extensionID>
     <extensionID>com.tuarua.firebase.VisionANE</extensionID>
     <extensionID>com.tuarua.firebase.VisionBarcodeANE</extensionID>
     <extensionID>com.tuarua.firebase.VisionFaceANE</extensionID>
@@ -20,7 +30,8 @@ _The following are the lists of Extensions for the full set of Vision components
     <extensionID>com.tuarua.firebase.VisionLabelANE</extensionID>
     <extensionID>com.tuarua.firebase.VisionCloudLabelANE</extensionID>
     <extensionID>com.tuarua.firebase.VisionLandmarkANE</extensionID>
-    
+    <extensionID>com.tuarua.firebase.NaturalLanguageANE</extensionID>
+    <extensionID>com.tuarua.firebase.ModelInterpreterANE</extensionID>
     ...
 </extensions>
 ```
@@ -85,6 +96,8 @@ _The following are the lists of Extensions for the full set of Vision components
     <extensionID>com.tuarua.firebase.VisionLabelANE</extensionID>
     <extensionID>com.tuarua.firebase.VisionCloudLabelANE</extensionID>
     <extensionID>com.tuarua.firebase.VisionLandmarkANE</extensionID>
+    <extensionID>com.tuarua.firebase.NaturalLanguageANE</extensionID>
+    <extensionID>com.tuarua.firebase.ModelInterpreterANE</extensionID>
     ...
 </extensions>
 `````
