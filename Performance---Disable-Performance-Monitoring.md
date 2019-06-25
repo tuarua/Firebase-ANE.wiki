@@ -17,7 +17,7 @@ reporting performance data from a pre-release version of your app during app dev
 You can add one of two keys to the InfoAdditions for your app xml to disable or deactivate Performance Monitoring:
 
  - To disable Performance Monitoring, but allow your app to enable it at runtime, 
- set **firebase_performance_collection_enabled** to **true** in your  app xml's **Info.plist** file.
+ set **firebase_performance_collection_enabled** to **false** in your  app xml's **Info.plist** file.
  - To completely deactivate Performance Monitoring with no option to enable it at runtime, 
   set **firebase_performance_collection_deactivated** to **true** in your app xml's **InfoAdditions**. 
   This setting overrides the firebase_performance_collection_enabled setting and must be 
