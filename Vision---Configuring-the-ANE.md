@@ -58,7 +58,7 @@ You will also need to include the following in your app manifest.
             <!-- To use multiple models: android:value="face,model2,model3" -->
 
         <!-- If using Barcode and Camera input -->
-        <activity android:name="com.tuarua.firebase.vision.PermissionActivity"
+        <activity android:name="com.tuarua.firebase.ml.vision.PermissionActivity"
             android:theme="@android:style/Theme.Translucent.NoTitleBar.Fullscreen" />
 
         <activity android:excludeFromRecents="false" android:hardwareAccelerated="true">
