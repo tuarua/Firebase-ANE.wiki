@@ -69,6 +69,10 @@ We need to patch some files in AIR SDK.
 
 - Copy the files from **AIRSDK_additions** into the corresponding folders in your AIRSDK.
 
+#### AIR 32 & 33
+This ANE is built against AIR 33 SDK. If you wish to use with AIR 32 for **Android** you will need to replace dx.jar in lib/android/bin/ with [this one](https://github.com/tuarua/Android-ANE-Dependencies/blob/master/AIR32_patch/lib/android/bin/dx.jar?raw=true)     
+You should use AIR 32 for **iOS** builds
+
 #### IDE Java Memory
 
 If you are including many FirebaseANEs (or many ANEs in general) you may get Memory errors from ADT when compiling your app.
