@@ -68,12 +68,13 @@ To find out more about writing Swift based ANEs see [FreSwift](https://github.co
 We need to patch some files in AIR SDK. 
 
 - Copy the files from **AIRSDK_additions** into the corresponding folders in your AIRSDK.
+- Create a file called _adt.cfg_ under _lib/_ with the following contents:
+
+UncompressedExtensions=jpg,jpeg,tflite,lite,emd,pb,tfl,wav,mp3,mp4
 
 #### AIR 32 & 33
 This ANE is built against AIR 33 SDK but will work with either 32 or 33 on **Android**.     
 You should use AIR 32 for **iOS** builds
-
-_Vision Model Interpreter and Language ANEs are not working due to tflite files being compressed. Waiting on fix from Harman._
 
 #### IDE Java Memory
 
