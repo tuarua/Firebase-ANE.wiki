@@ -16,7 +16,12 @@ You will also need to include the following in your app manifest. Update accordi
 
 ```xml
 <manifest android:installLocation="auto">
-    <uses-permission android:name="android.permission.INTERNET"/>
+    <service android:name="com.google.firebase.components.ComponentDiscoveryService" >
+        <meta-data
+            android:name="com.google.firebase.components:com.google.firebase.auth.FirebaseAuthRegistrar"
+            android:value="com.google.firebase.components.ComponentRegistrar" />
+        ...
+    </service>
     ...
 </manifest>
 ```
