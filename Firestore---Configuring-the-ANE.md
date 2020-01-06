@@ -22,6 +22,7 @@ You will also need to include the following in your app manifest. Update accordi
     <uses-permission android:name="android.permission.INTERNET"/>
     <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
     <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"/>
+    ...
     <application android:enabled="true">
         <service android:name="com.google.firebase.components.ComponentDiscoveryService" >
             <meta-data
