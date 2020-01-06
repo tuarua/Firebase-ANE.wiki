@@ -27,6 +27,12 @@ remembering to include the _**air.**_ prefix unless you are specifically removin
         android:authorities="air.com.yourcompany.appid.firebaseperfprovider"
         android:exported="false"
         android:initOrder="101" />
+    <service android:name="com.google.firebase.components.ComponentDiscoveryService" >
+        <meta-data
+            android:name="com.google.firebase.components:com.google.firebase.perf.component.FirebasePerfRegistrar"
+            android:value="com.google.firebase.components.ComponentRegistrar" />
+        ...
+    </service>
     </application>
     
 </manifest>
