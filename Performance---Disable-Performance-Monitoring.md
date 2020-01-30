@@ -29,28 +29,28 @@ You can also disable Performance Monitoring at build time, but allow your app to
 enable it at runtime, by adding a **<meta-data>** element to the **<application>** element of 
 your app's **manifestAdditions**, as follows:
 
-````xml
+```xml
 <application>
    ...
 <meta-data android:name="firebase_performance_collection_enabled" android:value="false" />
    ...
 </application>
-````
+```
 
 To completely deactivate Performance Monitoring with no option to enable it at runtime, add a **<meta-data>** element to 
 the **<application>** element of your app's **manifestAdditions**, as follows:
 
-````xml
+```xml
 <application>
    ...
 <meta-data android:name="firebase_performance_collection_deactivated" android:value="true" />
    ...
 </application>
-````
+```
 
 #### Disable automatic or manual data collection runtime 
 
-````actionscript
+```actionscript
 PerformanceANE.isDataCollectionEnabled = false;
 PerformanceANE.isInstrumentationEnabled = false;
-````
+```

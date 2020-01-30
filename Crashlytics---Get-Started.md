@@ -10,10 +10,10 @@ Click **Set up Crashlytics** in the [Firebase console](https://console.firebase.
 
 You must initialize Firebase before any Firebase reference is created or used. If you have already done this for another Firebase feature, you can skip this step.
 
-````actionscript
+```actionscript
 FirebaseANE.init();
-````
+```
 
-````actionscript
+```actionscript
 var crashlytics:CrashlyticsANE = CrashlyticsANE.crashlytics;
-````
+```

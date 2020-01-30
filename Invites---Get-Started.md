@@ -1,3 +1,5 @@
+### Firebase Invites is deprecated. You can create cross-platform invitation links that survive app installation using Firebase Dynamic Links. 
+
 > The contents of this page are based on the original [Firebase Documentation](https://firebase.google.com/docs/invites/)
 
 #### Before you begin
@@ -23,13 +25,13 @@ invitation. See the [Firebase Invites best practices](https://firebase.google.co
 
 When users tap your **Send Invitation** button, open the invitation dialog:
 
-````actionscript
+```actionscript
 var invite:Invite = new Invite("5 Dollar offer", "Try this out!");
 invite.deepLink = "http://example.com/offer/five_dollar_offer";
 invite.callToActionText = "Install!";
 invite.customImage = "https://www.google.com/images/branding/googlelogo/2x/googlelogo_color_272x92dp.png";
 invite.open();
-````
+```
 
 ##### Customize the invitation
 
@@ -49,13 +51,13 @@ to send. You can also customize the image and deep link URL that get sent in the
 If you have another OS version of your app and you want to send an invitation that can be opened on Android in addition 
 to iOS, set the **otherPlatformClientId** property before you open the invitation. For example:
 
-````actionscript
+```actionscript
 invite.otherPlatformClientId = "com.example.myapp";
-````
+```
 
 After the user sends the invitation, your app receives a callback to the **onInviteSent** method:
 
-````actionscript
+```actionscript
 invites.addEventListener(InvitesEvent.SUCCESS, onInviteSent);
 
 private function onInviteSent(event:InvitesEvent):void {
@@ -63,7 +65,7 @@ private function onInviteSent(event:InvitesEvent):void {
         trace("Invite sent to: " + id);
     }
 }
-````
+```
 
 #### Receive invitations
 
@@ -75,7 +77,7 @@ important for your app to provide a personalized onboarding experience to increa
 an engaged, long-term user of your app. To help you do this, the InvitesANE provides the deeplink and invitation 
 ID associated with the app invite received by the user.
 
-````actionscript
+```actionscript
 import com.tuarua.firebase.InvitesANE;
 import com.tuarua.firebase.invites.DynamicLinkResult;
 import com.tuarua.firebase.invites.DynamicLinkError;
@@ -94,4 +96,4 @@ private function onGetDynamicLink(dynamicLinkResult:DynamicLinkResult, error:Dyn
             + "\nInvitation Id: " + dynamicLinkResult.invitationId);
 }
 
-````
+```

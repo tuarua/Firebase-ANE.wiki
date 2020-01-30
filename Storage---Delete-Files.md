@@ -12,13 +12,13 @@ Be sure to restrict access to your Storage bucket again when you set up authenti
 
 To delete a file, first create a reference to that file. Then call the **remove** method on that reference.
 
-````actionscript
+```actionscript
 // Create a reference to the file to delete
 var desertRef:StorageReference = storageRef.child("desert.jpg");
 desertRef.remove(function(error:StorageError):void{
     
 });
-````
+```
 
 >**Note:** Deleting a file is a permenant action! If you care about restoring deleted files, make sure to back up your files, 
 or [enable Object Versioning](https://cloud.google.com/storage/docs/using-object-versioning#enable) on your Google Cloud Storage bucket.

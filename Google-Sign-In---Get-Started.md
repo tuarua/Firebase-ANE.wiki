@@ -13,27 +13,27 @@ You can let your users authenticate with Firebase using their Google Accounts by
 
 #### Add Google Sign In to your app 
 
-````actionscript 
+```actionscript 
 import com.tuarua.google.GoogleSignInANE;
 import com.tuarua.google.signin.events.GoogleSignInEvent;
 
 private var googleSignIn:GoogleSignInANE;
-````
+```
 
 #### To launch the Google Sign In screen:
 
-````actionscript 
+```actionscript 
 googleSignIn = GoogleSignInANE.googleSignIn;
 googleSignIn.addEventListener(GoogleSignInEvent.SIGN_IN, onGoogleSignIn);
 googleSignIn.addEventListener(GoogleSignInEvent.ERROR, onGoogleSignIn);
 googleSignIn.signIn();
-````
+```
 
 #### Authenticate with Firebase
 
 In the **onGoogleSignIn** method, we pass this GoogleAuthCredential to **auth.signIn()**:
  
-````actionscript 
+```actionscript 
 private function onGoogleSignIn(event:GoogleSignInEvent):void {
     if (event.error) {
         statusLabel.text = "Google Sign In error: " + event.error.errorID + " : " + event.error.message;
@@ -41,7 +41,7 @@ private function onGoogleSignIn(event:GoogleSignInEvent):void {
     }
     auth.signIn(event.credential, onSignedIn);
 }
-````
+```
 
 #### Next steps
 
@@ -52,6 +52,6 @@ regardless of how the user signs in.
 
 To sign out a user, call **signOut()**
 
-````actionscript 
+```actionscript 
 auth.signOut();
-````
+```

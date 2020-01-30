@@ -13,19 +13,19 @@ Collections and documents are created implicitly in Cloud Firestore. Simply assi
 In Cloud Firestore, the unit of storage is the document. A document is a lightweight record that contains fields, which map to values. Each document is identified by a name.
 A document representing a user **alovelace** might look like this:
 
-````
+```
 alovelace: {
     first: "Ada"
     last: "Lovelace"
     born: 1815 
 }
-````
+```
 
 >Note: Cloud Firestore supports a variety of data types for values: boolean, number, string, geo point, binary blob, and timestamp. You can also use arrays or nested objects, called maps, to structure data within a document.
 
 Complex, nested objects in a document are called maps. For example, you could structure the user's name from the example above with a map, like this:
 
-````
+```
 alovelace: {
     name: {
         first: "Ada"
@@ -33,7 +33,7 @@ alovelace: {
     }
     born : 1815
 }
-````
+```
 
 You may notice that documents look a lot like JSON. In fact, they basically are. There are some differences (for example, documents support extra data types and are limited in size to 1 MB), but in general, you can treat documents as lightweight JSON records.
 
@@ -41,7 +41,7 @@ You may notice that documents look a lot like JSON. In fact, they basically are.
 
 Documents live in collections, which are simply containers for documents. For example, you could have a **users** collection to contain your various users, each represented by a document:
 
-````
+```
 users: [
     alovelace: {
         first: "Ada",
@@ -54,7 +54,7 @@ users: [
         born: 1912
     }
 ]
-````
+```
 
 Cloud Firestore is schemaless, so you have complete freedom over what fields you put in each document and what data types you store in those fields. Documents within the same collection can all contain different fields or store different types of data in those fields. However, it's a good idea to use the same fields and data types across multiple documents, so that you can query the documents more easily.
 
@@ -68,25 +68,25 @@ You do not need to "create" or "delete" collections. After you create the first 
 
 Every document in Cloud Firestore is uniquely identified by its location within the database. The previous example showed a document **alovelace** within the collection **users**. To refer to this location in your code, you can create a _reference_ to it.
 
-````actionscript
+```actionscript
 var alovelaceDocumentRef:DocumentReference = db.collection("users").document("alovelace")
-````
+```
 
 A reference is a lightweight object that just points to a location in your database. You can create a reference whether or not data exists there, and creating a reference does not perform any network operations.
 
 You can also create references to collections:
 
-````actionscript
+```actionscript
 var usersCollectionRef:CollectionReference = db.collection("users");
-````
+```
 
 >**Note:** Collection references and document references are two distinct types of references and let you perform different operations. For example, you could use a collection reference for querying the documents in the collection, and you could use a document reference to read or write an individual document.
 
 For convenience, you can also create references by specifying the path to a document or collection as a string, with path components separated by a forward slash (/). For example, to create a reference to the alovelace document:
 
-````actionscript
+```actionscript
 var aLovelaceDocumentReference:DocumentReference = db.document("users/alovelace");
-````
+```
 
 #### Subcollections
 
@@ -96,7 +96,7 @@ The best way to store messages in this scenario is by using subcollections. A su
 
 You can create a subcollection called messages for every **room** document in your **rooms** collection:
 
-````
+```
 rooms: [
     roomA: {
     name: "my chat room"
@@ -109,15 +109,15 @@ rooms: [
      ],
      ... 
 ]
-````
+```
 
 In this example, you would create a reference to a message in the subcollection with the following code:
 
-````actionscript
+```actionscript
 var messageRef:DocumentReference = db.collection("rooms")
                     .document("roomA")
                     .collection("messages").document("message1");
-````
+```
 
 Notice the alternating pattern of collections and documents. Your collections and documents must always follow this pattern. You cannot reference a collection in a collection or a document in a document.
 

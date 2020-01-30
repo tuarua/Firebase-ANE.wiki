@@ -18,33 +18,33 @@ and then follow the instructions to [Set up a Firebase Remote Config Project](ht
 
 First, the sample gets a Remote Config object instance and enables developer mode to allow for frequent refreshes of the cache:
 
-````actionscript
+```actionscript
 remoteConfig = RemoteConfigANE.remoteConfig;
 remoteConfig.configSettings = new RemoteConfigSettings(true);
-````
+```
 
 Then, the sample sets in-app default values from an object:
 
-````actionscript
+```actionscript
 remoteConfig.setDefaults(
         {
             "welcome_message_caps": false,
             "welcome_message": "I am a default message"
         }
 );
-````
+```
 
 Now, the sample creates a fetch request to fetch values from the Remote Config service and calls activateFetched to make those values available to the app:
 
-````actionscript
+```actionscript
 remoteConfig.addEventListener(RemoteConfigEvent.FETCH, onRemoteConfig);
 
 remoteConfig.fetch(expirationDuration);
-````
+```
 
 Now that the welcome message has been updated, you can display the updated welcome message in the app:
 
-````actionscript
+```actionscript
 private function onRemoteConfig(event:RemoteConfigEvent):void {
     remoteConfig.activateFetched();
     var message:String = remoteConfig.getString("welcome_message");
@@ -53,7 +53,7 @@ private function onRemoteConfig(event:RemoteConfigEvent):void {
     }
     trace(message);
 }
-````
+```
 
 You can access your Remote Config parameters using one of the getString, getNumber, getByteArray, or getBoolean properties.
 

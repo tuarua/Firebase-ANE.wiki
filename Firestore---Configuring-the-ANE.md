@@ -4,20 +4,19 @@
 
 Firstly, complete the _Configuring the ANE_ section for [Analytics](https://github.com/tuarua/Firebase-ANE/wiki/Analytics---Configuring-the-ANE).
 
-````xml
+```xml
 <extensions>
     <extensionID>com.squareup.okhttp.okhttp</extensionID>
     <extensionID>com.google.guava.guava</extensionID>
-    <extensionID>android.arch.lifecycle.runtime</extensionID>
     <extensionID>com.google.firebase.firebase-firestore</extensionID>
     <extensionID>com.tuarua.firebase.FirestoreANE</extensionID>
     ...
 </extensions>
-`````
+```
 
 You will also need to include the following in your app manifest. Update accordingly.
 
-````xml
+```xml
 <manifest android:installLocation="auto">
     <uses-permission android:name="android.permission.INTERNET"/>
     <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
@@ -28,12 +27,15 @@ You will also need to include the following in your app manifest. Update accordi
             <meta-data
                 android:name="com.google.firebase.components:com.google.firebase.firestore.FirestoreRegistrar"
                 android:value="com.google.firebase.components.ComponentRegistrar" />
+            <meta-data
+                android:name="com.google.firebase.components:com.google.firebase.firestore.ktx.FirebaseFirestoreKtxRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar" />
             ...
          </service>
     ...
     </application>
 </manifest>
-`````
+```
 
 -------------
 
@@ -45,12 +47,12 @@ You will also need to include the following in your app manifest. Update accordi
 
 Firstly, complete the _Configuring the ANE_ section for [Analytics](https://github.com/tuarua/Firebase-ANE/wiki/Analytics---Configuring-the-ANE).
 
-````xml
+```xml
 <extensions>
     <extensionID>com.tuarua.firebase.FirestoreANE</extensionID>
     ...
 </extensions>
-`````
+```
 
 You will also need to package **gRPCCertificates.bundle** in the root when packaging your AIR app.
 

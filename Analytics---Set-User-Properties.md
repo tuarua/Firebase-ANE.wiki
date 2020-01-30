@@ -18,9 +18,9 @@ of your choosing for each property.
 The following example shows adding a hypothetical favorite food property, which assigns the value in the string food 
 to the active user:
 
-````actionscript
+```actionscript
 analytics.setUserProperty("favorite_food", food);
-````
+```
 
 >**Note:** Once the property is registered, it can take several hours for data collected with the property to be included 
 in reports. When the new data is available, the user property can be used as a report filter or audience definition.

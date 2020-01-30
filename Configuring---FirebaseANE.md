@@ -10,13 +10,13 @@ Download and open **google-services.json** for reference
 
 Create the following file:
  
-````
+```
 native_extension/ane/META-INF/ANE/Android-ARM/com.tuarua.firebase.FirebaseANE-res/values/values.xml
-````
+```
 
 with the following contents:
 
-````xml
+```xml
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">FirebaseANE</string>
@@ -31,7 +31,7 @@ with the following contents:
     <!-- Optional. Comment out if your Firebase Account is not linked to Google Analytics -->
     <string name="ga_trackingId" translatable="false">[JSON tracking_id]</string>
 </resources>
-````
+```
 
 Edit the values above with the corresponding values from **google-services.json**
 
@@ -43,19 +43,19 @@ To do this we are going to modify FirebaseANE.ane by _zipping_ the xml file into
 
 Change directory into the _native_extension/ane_ folder eg
 
-````bash
+```bash
 cd /MyMac/dev/AIR/Firebase-ANE/native_extension/ane
-````
+```
 
-````bash
+```bash
 bash /MyMac/dev/AIR/Firebase-ANE/native_extension/ane/apply_firebase_config.sh
-````
+```
 
 If using Windows for Android use Command Prompt
 
-````bash
+```bash
 apply_firebase_config.bat
-````
+```
 
 -------------
 

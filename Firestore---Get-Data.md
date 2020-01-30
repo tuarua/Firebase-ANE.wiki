@@ -13,7 +13,7 @@ snapshot each time the document changes.
 
 To get started, write some data about cities so we can look at different ways to read it back:
 
-````actionscript
+```actionscript
 var citiesRef:CollectionReference = db.collection("cities");
 citiesRef.document("SF").setData({
     "name": "San Francisco",
@@ -47,13 +47,13 @@ citiesRef.document("BJ").setData({
     "capital": true,
     "population": 21500000
 });
-````
+```
 
 #### Get a document
 
 The following example shows how to retrieve the contents of a single document using **getDocument()**:
 
-````actionscript
+```actionscript
 var docRef:DocumentReference = db.collection("cities").document("SF");
 docRef.getDocument(onDocSnapshot);
 function onDocSnapshot(document:DocumentSnapshot, error:FirestoreError, realtime:Boolean):void {
@@ -61,7 +61,7 @@ function onDocSnapshot(document:DocumentSnapshot, error:FirestoreError, realtime
 
     }
 }
-````
+```
 
 >**Note:** If there is no document at the location referenced by docRef, the resulting document will be 
 empty and calling exists on it will return false.
@@ -72,7 +72,7 @@ The previous example retrieved the contents of the document as a map, but in som
 convenient to use a custom object type. In AS3, you defined a City class that you used to define 
 each city. You can turn your document back into a City object:
 
-````actionscript
+```actionscript
 var docRef:DocumentReference = db.collection("cities").document("SF");
 docRef.map(City);
 docRef.getDocument(onDocSnapshot);
@@ -81,7 +81,7 @@ function onDocSnapshot(document:DocumentSnapshot, error:FirestoreError, realtime
         var city:City = document.data as City;
     }
 }
-````
+```
 
 >Important: Each custom class must have a public constructor that takes no arguments. In addition, the class must 
 include properties, each declared as public.
@@ -92,7 +92,7 @@ You can also retrieve multiple documents with one request by querying documents 
 For example, you can use **where()** to query for all of the documents that meet a certain condition, 
 then use **getDocuments()** to retrieve the results:
 
-````actionscript
+```actionscript
 db.collection("cities").where("capital", "==", true)
 .getDocuments(function (snapshot:QuerySnapshot, error:FirestoreError):void {
     if (error) {
@@ -103,11 +103,11 @@ db.collection("cities").where("capital", "==", true)
         trace(document.id);
     }
 });
-````
+```
 
 In addition, you can retrieve all documents in a collection by omitting the **where()** filter entirely:
 
-````actionscript
+```actionscript
 db.collection("cities").getDocuments(function (snapshot:QuerySnapshot, error:FirestoreError):void {
     if (error) {
         trace("Error getting documents: "+error);
@@ -117,4 +117,4 @@ db.collection("cities").getDocuments(function (snapshot:QuerySnapshot, error:Fir
         trace(document.id);
     }
 });
-````
+```

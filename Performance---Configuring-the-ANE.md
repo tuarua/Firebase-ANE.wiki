@@ -4,18 +4,20 @@
 
 Firstly, complete the _Configuring the ANE_ section for [Analytics](https://github.com/tuarua/Firebase-ANE/wiki/Analytics---Configuring-the-ANE).
 
-````xml
+Secondly, complete the _Configuring the ANE_ section for [Remote Config](https://github.com/tuarua/Firebase-ANE/wiki/Remote-Config---Configuring-the-ANE).
+
+```xml
 <extensions>
     <extensionID>com.tuarua.firebase.PerformanceANE</extensionID>
     <extensionID>com.google.firebase.firebase-perf</extensionID>
     ...
 </extensions>
-`````
+```
 
 You will also need to include the following in your app manifest. Update **_air.com.yourcompany.appid_** with your application Id,
 remembering to include the _**air.**_ prefix unless you are specifically removing it as part of your build options.
 
-````xml
+```xml
 <manifest android:installLocation="auto">
     <uses-permission android:name="android.permission.INTERNET"/>
     <uses-permission android:name="com.google.android.providers.gsf.permission.READ_GSERVICES" />
@@ -29,14 +31,14 @@ remembering to include the _**air.**_ prefix unless you are specifically removin
         android:initOrder="101" />
     <service android:name="com.google.firebase.components.ComponentDiscoveryService" >
         <meta-data
-            android:name="com.google.firebase.components:com.google.firebase.perf.component.FirebasePerfRegistrar"
+            android:name="com.google.firebase.components:com.google.firebase.perf.FirebasePerfRegistrar"
             android:value="com.google.firebase.components.ComponentRegistrar" />
         ...
     </service>
     </application>
     
 </manifest>
-`````
+```
 
 -------------
 
@@ -48,9 +50,12 @@ remembering to include the _**air.**_ prefix unless you are specifically removin
 
 Firstly, complete the _Configuring the ANE_ section for [Analytics](https://github.com/tuarua/Firebase-ANE/wiki/Analytics---Configuring-the-ANE).
 
-````xml
+Secondly, complete the _Configuring the ANE_ section for [Remote Config](https://github.com/tuarua/Firebase-ANE/wiki/Remote-Config---Configuring-the-ANE).
+
+
+```xml
 <extensions>
     <extensionID>com.tuarua.firebase.PerformanceANE</extensionID>
     ...
 </extensions>
-`````
+```

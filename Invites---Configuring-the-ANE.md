@@ -1,3 +1,5 @@
+###  Firebase Invites is deprecated. You can create cross-platform invitation links that survive app installation using Firebase Dynamic Links. 
+
 ## Android
 
 ##### The ANE + Dependencies
@@ -5,7 +7,7 @@
 Firstly, complete the _Configuring the ANE_ sections for both [Analytics](https://github.com/tuarua/Firebase-ANE/wiki/Analytics---Configuring-the-ANE) 
 and [DynamicLinks](https://github.com/tuarua/Firebase-ANE/wiki/Dynamic-Links---Configuring-the-ANE).
 
-````xml
+```xml
 <extensions>
     <extensionID>com.tuarua.firebase.InvitesANE</extensionID>
     <extensionID>com.tuarua.google.GoogleSignInANE</extensionID>
@@ -14,11 +16,11 @@ and [DynamicLinks](https://github.com/tuarua/Firebase-ANE/wiki/Dynamic-Links---C
     <extensionID>com.google.firebase.firebase-invites</extensionID>
     ...
 </extensions>
-`````
+```
 
 You will also need to include the following in your app manifest. Update **_yourcompany.com_** with your domain.
 
-````xml
+```xml
 <manifest android:installLocation="auto">
     <uses-permission android:name="android.permission.INTERNET"/>
     <uses-permission android:name="android.permission.GET_ACCOUNTS" />
@@ -33,7 +35,7 @@ You will also need to include the following in your app manifest. Update **_your
     </application>
     
 </manifest>
-`````
+```
 
 -------------
 
@@ -46,17 +48,17 @@ You will also need to include the following in your app manifest. Update **_your
 Firstly, complete the _Configuring the ANE_ sections for both [Analytics](https://github.com/tuarua/Firebase-ANE/wiki/Analytics---Configuring-the-ANE) 
 and [DynamicLinks](https://github.com/tuarua/Firebase-ANE/wiki/Dynamic-Links---Configuring-the-ANE).
 
-````xml
+```xml
 <extensions>
     <extensionID>com.tuarua.firebase.InvitesANE</extensionID>
     <extensionID>com.tuarua.google.GoogleSignInANE</extensionID>
     ...
 </extensions>
-`````
+```
 
 You will also need to include the following in your app manifest.
 
-````xml
+```xml
 <InfoAdditions>
     <![CDATA[
         <key>NSContactsUsageDescription</key>
@@ -65,7 +67,7 @@ You will also need to include the following in your app manifest.
 
     ]]>
 </InfoAdditions>
-`````
+```
 
 You will also need to package **GoogleSignIn.bundle**, **GINInviteResources.bundle**, **GPPACLPickerResources.bundle** in 
 the root when packaging your AIR app.

@@ -9,7 +9,7 @@ and [Get Realtime Updates](https://github.com/tuarua/Firebase-ANE/wiki/Firestore
 
 To get started, write some data about cities so we can look at different ways to read it back:
 
-````actionscript
+```actionscript
 var citiesRef:CollectionReference = db.collection("cities");
 citiesRef.document("SF").setData({
     "name": "San Francisco",
@@ -43,35 +43,35 @@ citiesRef.document("BJ").setData({
     "capital": true,
     "population": 21500000
 });
-````
+```
 
 #### Simple queries
 
-````actionscript
+```actionscript
 // Create a reference to the cities collection
 var citiesRef:CollectionReference = db.collection("cities");
 
 // Create a query against the collection.
 var query:Query = citiesRef.where("state", "==", "CA");
-````
+```
 
 The following query returns all the capital cities:
 
-````actionscript
+```actionscript
 // The following query returns all the capital cities:
 var capitalCities:Query = db.collection("cities").where("capital", "==", true);
-````
+```
 
 The where() method takes three parameters: a field to filter on, a comparison operation, and a value. 
 The comparison can be <, <=, ==, >, or >=.
 
 Some example filters:
 
-````actionscript
+```actionscript
 citiesRef.where("state", "==" , "CA");
 citiesRef.where("population", "<", 100000);
 citiesRef.where("name", ">=", "San Francisco");
-````
+```
 
 #### Compound queries
 
@@ -79,7 +79,7 @@ You can also chain multiple where() methods to create more specific queries (log
 However, to combine the equality operator (==) with a range comparison (<, <=, >, or >=), 
 make sure to create a [custom index](https://firebase.google.com/docs/firestore/query-data/queries).
 
-````actionscript
+```actionscript
 citiesRef.where("state", "==", "CO").where("name", "==", "Denver");
 citiesRef.where("state", "==" ,"CA").where("population", "<", 1000000);
-````
+```

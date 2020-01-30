@@ -4,20 +4,20 @@
 
 You must initialize Firebase before any Firebase reference is created or used. If you have already done this for another Firebase feature, you can skip this step.
 
-````actionscript
+```actionscript
 FirebaseANE.init();
-````
+```
 
-````actionscript
+```actionscript
 var storage:StorageANE = StorageANE.storage;
-````
+```
 
 #### Use multiple storage buckets
 
 If you want to use a storage bucket other than the default provided above, or use multiple storage buckets in a single app, you can create an instance of Storage that references your custom bucket:
 
-````actionscript
+```actionscript
 // Get a non-default Storage bucket
 StorageANE.url = "gs://my-custom-bucket";
 var storage:StorageANE = StorageANE.storage;
-````
+```

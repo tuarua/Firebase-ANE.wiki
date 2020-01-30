@@ -10,7 +10,8 @@ Regardless of which Firebase module(s) you choose to use your project must have 
     <extensionID>com.tuarua.frekotlin</extensionID>
     <extensionID>org.greenrobot.eventbus</extensionID>
     <extensionID>com.google.code.gson.gson</extensionID>
-    <extensionID>com.android.support.support-v4</extensionID>
+    <extensionID>androidx.legacy.legacy-support-v4</extensionID>
+    <extensionID>com.google.android.gms.play-services-measurement</extensionID>
     <extensionID>com.google.android.gms.play-services-base</extensionID>
     <extensionID>com.google.firebase.firebase-analytics</extensionID>
     <extensionID>com.google.firebase.firebase-iid</extensionID>
@@ -35,6 +36,9 @@ You will also need to include the following in your app manifest. Update accordi
             android:value="com.google.firebase.components.ComponentRegistrar" />
         <meta-data
             android:name="com.google.firebase.components:com.google.firebase.iid.Registrar"
+            android:value="com.google.firebase.components.ComponentRegistrar" />
+        <meta-data
+            android:name="com.google.firebase.components:com.google.firebase.ktx.FirebaseCommonKtxRegistrar"
             android:value="com.google.firebase.components.ComponentRegistrar" />
     </service>
     

@@ -10,14 +10,14 @@ Create a reference to upload, download, or delete a file, or to get or update it
 
 References are created using the FirebaseStorage service and calling its reference method.
 
-````actionscript
+```actionscript
 storage = StorageANE.storage;
 var storageRef:StorageReference = storage.reference();
-````
+```
 
 You can create a reference to a location lower in the tree, say 'images/space.jpg', by using the child method on an existing reference.
 
-````actionscript
+```actionscript
 // Create a child reference
 // imagesRef now points to "images"
 var imagesRef:StorageReference = storageRef.child("images");
@@ -30,13 +30,13 @@ var spaceRef:StorageReference = storageRef.child("images/space.jpg")
 // This is equivalent to creating the full reference
 var storagePath:String = "\(your_firebase_storage_bucket)/images/space.jpg";
 spaceRef = storage.reference(storagePath);
-````
+```
 
 #### Navigate with References
 
 You can also use the **parent** and **root** methods to navigate up in our file hierarchy. **parent** navigates up one level, while **root** navigates all the way to the top.
 
-````actionscript
+```actionscript
 // Parent allows us to move to the parent of a reference
 // imagesRef now points to 'images'
 var imagesRef:StorageReference = storageRef.parent();
@@ -44,24 +44,24 @@ var imagesRef:StorageReference = storageRef.parent();
 // Root allows us to move all the way back to the top of our bucket
 // rootRef now points to the root
 var rootRef:StorageReference = storageRef.root();
-````
+```
 
 **child**, **parent**, and **root** can be chained together multiple times, as each returns a reference. The exception is the **parent** of **root**, which is **null**.
 
-````actionscript
+```actionscript
 // References can be chained together multiple times
 // earthRef points to "images/earth.jpg"
 var earthRef:StorageReference = spaceRef.parent().child("earth.jpg");
 
 // nullRef is null, since the parent of root is null
 var nullRef:StorageReference = spaceRef.root().parent()
-````
+```
 
 #### Reference Properties
 
 You can inspect references to better understand the files they point to using the **path**, **name**, and **bucket** properties. These properties get the file's full path, name, and bucket.
 
-````actionscript
+```actionscript
 // Reference's path is: "images/space.jpg"
 // This is analogous to a file path on disk
 spaceRef.path;
@@ -72,7 +72,7 @@ spaceRef.name;
 
 // Reference's bucket is the name of the storage bucket where files are stored
 spaceRef.bucket;
-````
+```
 
 #### Limitations on References
 

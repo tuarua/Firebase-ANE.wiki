@@ -4,17 +4,17 @@
 
 Firstly, complete the _Configuring the ANE_ section for [Analytics](https://github.com/tuarua/Firebase-ANE/wiki/Analytics---Configuring-the-ANE).
 
-````xml
+```xml
 <extensions>
     <extensionID>com.tuarua.firebase.DynamicLinksANE</extensionID>
     <extensionID>com.google.firebase.firebase-dynamic-links</extensionID>
     ...
 </extensions>
-`````
+```
 
 You will also need to include the following in your app manifest. Update **_yourcompany.com_** with your domain.
 
-````xml
+```xml
 <manifest android:installLocation="auto">
     <uses-permission android:name="android.permission.INTERNET"/>
     ...
@@ -27,10 +27,16 @@ You will also need to include the following in your app manifest. Update **_your
             <data android:host="yourcompany.com" android:scheme="https"/>
         </intent-filter>
         ...
+        <service android:name="com.google.firebase.components.ComponentDiscoveryService" >
+            <meta-data
+                 android:name="com.google.firebase.components:com.google.firebase.dynamiclinks.internal.FirebaseDynamicLinkRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
+         </service>
+         ...
     </application>
     
 </manifest>
-`````
+```
 
 -------------
 
@@ -42,16 +48,16 @@ You will also need to include the following in your app manifest. Update **_your
 
 Firstly, complete the _Configuring the ANE_ section for [Analytics](https://github.com/tuarua/Firebase-ANE/wiki/Analytics---Configuring-the-ANE).
 
-````xml
+```xml
 <extensions>
     <extensionID>com.tuarua.firebase.DynamicLinksANE</extensionID>
     ...
 </extensions>
-`````
+```
 
 You will also need to include the following in your app manifest. Update **_yourCustomScheme_** with your applications custom url scheme.
 
-````xml
+```xml
 <InfoAdditions>
     <![CDATA[
         <key>CFBundleURLTypes</key>
@@ -66,11 +72,11 @@ You will also need to include the following in your app manifest. Update **_your
         ...
     ]]>
 </InfoAdditions>
-`````
+```
 
 Update **_abc123_** with your app code as per the [Firebase docs](https://firebase.google.com/docs/dynamic-links/ios/create#set-up-firebase-and-the-dynamic-links-sdk)
 
-````xml
+```xml
 <Entitlements>
     <![CDATA[
         <key>com.apple.developer.associated-domains</key>
@@ -79,4 +85,4 @@ Update **_abc123_** with your app code as per the [Firebase docs](https://fireba
         </array>
 	]]>
 </Entitlements>
-`````
+```

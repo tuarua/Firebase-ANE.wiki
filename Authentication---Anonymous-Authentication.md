@@ -17,11 +17,11 @@ credentials to the anonymous account so that they can continue to work with thei
 When a signed-out user uses an app feature that requires authentication with Firebase, sign in the user anonymously by 
 completing the following steps:
 
-````actionscript
+```actionscript
 auth.signInAnonymously(onSignedIn);
 
 private function onSignedIn(error:AuthError):void {
     var user:FirebaseUser = auth.currentUser;
     trace(user.isAnonymous); //true
 });
-````
+```

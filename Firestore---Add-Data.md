@@ -13,7 +13,7 @@ If you want to write data in bulk, see [Transactions and Batched Writes](https:/
 
 To create or overwrite a single document, use the **setData** method:
 
-````actionscript
+```actionscript
 db.collection("cities").document("LA").set({
     "name": "Los Angeles",
     "state": "CA",
@@ -25,13 +25,13 @@ db.collection("cities").document("LA").set({
         trace("Document successfully written!");
     }
 });
-````
+```
 
 If the document does not exist, it will be created. If the document does exist, its contents will be overwritten with the newly provided data, unless you specify that the data should be merged into the existing document, as follows:
 
-````actionscript
+```actionscript
 db.collection("cities").document("BJ").setData({"capital": true}, null, true);
-````
+```
 
 If you're not sure whether the document exists, pass the option to merge the new data with any existing document to avoid overwriting entire documents.
 
@@ -39,29 +39,29 @@ If you're not sure whether the document exists, pass the option to merge the new
 
 When you use **setData** to create a document, you must specify an ID for the document to create. For example:
 
-````actionscript
+```actionscript
 db.collection("cities").document("new-city-id").setData(data);
-````
+```
 
 But sometimes there isn't a meaningful ID for the document, and it's more convenient to let Cloud Firestore auto-generate an ID for you. You can do this by calling **addDocument()**:
 
-````actionscript
+```actionscript
 var ref: DocumentReference;
 ref = db.collection("cities").addDocument({
     "name": "Tokyo",
     "country": "Japan"});
-````
+```
 
 In some cases, it can be useful to create a document reference with an auto-generated ID, then use the reference later. For this use case, you can call **document**():
 
-````actionscript
+```actionscript
 var newCityRef:DocumentReference = db.collection("cities").document();
 
 // later...
 newCityRef.setData({
     // ...
 });
-````
+```
 
 Behind the scenes, **.addDocument(...)** and **.document()** **.setData(...)** are completely equivalent, so you can use whichever is more convenient.
 
@@ -69,16 +69,16 @@ Behind the scenes, **.addDocument(...)** and **.document()** **.setData(...)** a
 
 To update some fields of a document without overwriting the entire document, use the **updateData**() method:
 
-````actionscript
+```actionscript
 var washingtonRef:DocumentReference = db.collection("cities").document("DC");
 washingtonRef.updateData({"capital": true});
-````
+```
 
 ##### Update fields in nested objects
 
 If your document contains nested objects, you can use "dot notation" to reference nested fields within the document when you call **updateData()**:
 
-````actionscript
+```actionscript
 // Create an initial document to update.
 var frankDocRef:DocumentReference = db.collection("users").document("frank");
 frankDocRef.setData({
@@ -90,12 +90,12 @@ frankDocRef.setData({
     },
     "age":12
 });
-````
+```
 
-````actionscript
+```actionscript
  // To update age and favorite color:
 db.collection("users").document("frank").updateData({
     "age":13,
     "favorites.color": "Red"
 });
-````
+```

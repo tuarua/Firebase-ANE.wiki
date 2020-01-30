@@ -6,8 +6,8 @@
 
 You will need
 
-- AIR 32.0.0.103 or greater
-- Xcode 10.1
+- AIR 33.0.2.338+
+- Xcode 11.3
 - [wget](http://rudix.org/packages/wget.html) on macOS
 - Powershell on Windows
 - [7-Zip](https://www.7-zip.org/) on Windows

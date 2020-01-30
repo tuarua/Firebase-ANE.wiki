@@ -4,18 +4,18 @@
 
 Firstly, complete the _Configuring the ANE_ section for [Analytics](https://github.com/tuarua/Firebase-ANE/wiki/Analytics---Configuring-the-ANE).
 
-````xml
+```xml
 <extensions>
     <extensionID>com.tuarua.google.GoogleSignInANE</extensionID>
     <extensionID>android.arch.lifecycle.runtime</extensionID>
     <extensionID>com.google.android.gms.play-services-auth</extensionID>
     ...
 </extensions>
-`````
+```
 
 You will also need to include the following in your app manifest.
 
-````xml
+```xml
 <manifest android:installLocation="auto">
     <uses-permission android:name="android.permission.INTERNET"/>
     ...
@@ -27,7 +27,7 @@ You will also need to include the following in your app manifest.
     </application>
     
 </manifest>
-`````
+```
 
 -------------
 
@@ -39,11 +39,11 @@ You will also need to include the following in your app manifest.
 
 Firstly, complete the _Configuring the ANE_ section for [Analytics](https://github.com/tuarua/Firebase-ANE/wiki/Analytics---Configuring-the-ANE).
 
-````xml
+```xml
 <extensions>
     <extensionID>com.tuarua.google.GoogleSignInANE</extensionID>
     ...
 </extensions>
-`````
+```
 
 You will also need to package **GoogleSignIn.bundle** in the root when packaging your AIR app.

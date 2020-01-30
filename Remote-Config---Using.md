@@ -5,13 +5,13 @@ you to modify the appearance and behavior of your app without distributing an ap
 
 #### Add Remote Config to your app 
 
-````actionscript
+```actionscript
 import com.tuarua.firebase.RemoteConfigANE;
 
 private var remoteConfig:RemoteConfigANE;
 
 remoteConfig = RemoteConfigANE.remoteConfig;
-````
+```
 
 This object is used to store in-app default parameter values, fetch updated parameter values from the service, and 
 control when fetched values are made available to your app. To learn more, see [Remote Config API Overview](https://firebase.google.com/docs/remote-config/api-overview).
@@ -21,14 +21,14 @@ control when fetched values are made available to your app. To learn more, see [
 You can set in-app default parameter values in the Remote Config object, so that your app behaves as intended before 
 it connects to the Remote Config Server, and so that default values are available if none are set in the service.
 
-````actionscript
+```actionscript
 remoteConfig.setDefaults(
         {
             "welcome_message_caps": false,
             "welcome_message": "I am a default message"
         }
 );
-````
+```
 
 
 #### Get parameter values to use in your app 

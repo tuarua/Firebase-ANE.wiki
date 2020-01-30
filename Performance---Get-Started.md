@@ -10,33 +10,33 @@ You can have multiple custom traces in your app, and it is possible to have more
 can have one or more metrics to count performance-related events in your app, and those metrics are 
 associated with the traces that create them.
 
-````actionscript
+```actionscript
 import com.tuarua.firebase.PerformanceANE;
 import com.tuarua.firebase.performance.Trace;
 
 private var tracer:Trace;
-````
+```
 
 Just before the code where you want to start a trace in your app, add the following lines of code to start a trace called test **trace()** 
 
-````actionscript
+```actionscript
 tracer = new Trace("test_trace");
 tracer.start();
-````
+```
 
 To count performance-related events that occur in your app (such as cache hits or retries), 
 add a line of code similar to the following each time that the event occurs, using a string other than 
 retry to name that event if you are counting a different type of event: 
 
-````actionscript
+```actionscript
 tracer.incrementMetric("hits");
-````
+```
 
 Just after the code where you want to stop your trace, add the following line of code: 
 
-````actionscript
+```actionscript
 tracer.stop();
-````
+```
 
 #### Check the Firebase console for Performance Monitoring results 
 

@@ -14,7 +14,7 @@ To download a file, first [create a Cloud Storage reference](https://github.com/
 to the file you want to download. You can create a reference by appending child paths to the storage root, or you can create a reference from an 
 existing gs:// or https:// URL referencing an object in Cloud Storage.
 
-````actionscript
+```actionscript
 // Create a reference with an initial file path and name
 var pathReference:StorageReference = storage.reference("images/stars.jpg");
 
@@ -24,7 +24,7 @@ var gsReference:StorageReference = storage.reference(null, "gs://<your-firebase-
 // Create a reference from an HTTPS URL
 // Note that in the URL, characters are URL escaped!
 var httpsReference:StorageReference = storage.reference(null, "https://firebasestorage.googleapis.com/b/bucket/o/images%20stars.jpg");
-````
+```
 
 #### Download in memory
 
@@ -34,12 +34,12 @@ If you request a file larger than your app's available memory, your app will cra
 To protect against memory issues, make sure to set the max size to something you know your app can handle, 
 or use another download method.
 
-````actionscript
+```actionscript
 var islandRef:StorageReference = storageRef.child("images/island.jpg")
 var downloadTask:DownloadTask = islandRef.getData(1 * 1024 * 1024);
 downloadTask.addEventListener(StorageEvent.TASK_COMPLETE, onDownloadBytesSuccess, false, 0, true);
 downloadTask.addEventListener(StorageErrorEvent.ERROR, onDownloadError, false, 0, true)
-````
+```
 
 #### Download to a local file
 
@@ -47,25 +47,25 @@ The **write** method downloads a file directly to a local device.
 Use this if your users want to have access to the file while offline or to share in a different app. write 
 returns an DownloadTask which you can use to manage your download and monitor the status of the upload.
 
-````actionscript
+```actionscript
 var islandRef:StorageReference = storageRef.child("images/island.jpg")
 var downloadTask:DownloadTask = islandRef.write(File.applicationStorageDirectory.resolvePath("downloaded-logo.png"));
 downloadTask.addEventListener(StorageEvent.TASK_COMPLETE, onDownloadFileSuccess, false, 0, true);
 downloadTask.addEventListener(StorageErrorEvent.ERROR, onDownloadError, false, 0, true);
-````
+```
 
 #### Generate a download URL
 
 If you already have download infrastructure based around URLs, or just want a URL to share, 
 you can get the download URL for a file by calling the **downloadUrl** method on a storage reference.
 
-````actionscript
+```actionscript
 // Create a reference to the file you want to download
 var starsRef:StorageReference = storageRef.child("images/stars.jpg");
 starsRef.downloadUrl(function (url:String, error:StorageError):void {
     trace(url);
 });
-````
+```
 
 #### Manage Downloads
 
@@ -73,7 +73,7 @@ In addition to starting downloads, you can pause, resume, and cancel uploads usi
 and **cancel** methods. Canceling a download causes the upload to fail with an error 
 indicating that the download was canceled.
 
-````actionscript
+```actionscript
 // Start downloading a file
 var downloadTask:DownloadTask = islandRef.write(File.applicationStorageDirectory.resolvePath("downloaded-logo.png"));
 
@@ -85,15 +85,15 @@ downloadTask.resume();
 
 // Cancel the download
 downloadTask.cancel();
-````
+```
 
 #### Monitor Download Progress
 
 You can attach listeners to DownloadTasks in order to monitor the progress of the download.
 
-````actionscript
+```actionscript
 downloadTask.addEventListener(StorageProgressEvent.PROGRESS, onDownloadProgress);
 private function onDownloadProgress(event:StorageProgressEvent):void {
     trace(event);
 }
-````
+```

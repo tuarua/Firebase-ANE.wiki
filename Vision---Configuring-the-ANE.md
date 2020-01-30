@@ -4,21 +4,17 @@
 
 Firstly, complete the _Configuring the ANE_ section for [Analytics](https://github.com/tuarua/Firebase-ANE/wiki/Analytics---Configuring-the-ANE).
 
+Secondly, complete the _Configuring the ANE_ section for [Remote Config](https://github.com/tuarua/Firebase-ANE/wiki/Remote-Config---Configuring-the-ANE).
+
 _The following are the lists of Extensions for the full set of Vision components. Delete entries not required._
 
 ```xml
 <extensions>
-    <extensionID>com.tuarua.frekotlin</extensionID>
-    <extensionID>org.jetbrains.kotlinx.kotlinx-coroutines-android</extensionID>
-    <extensionID>org.greenrobot.eventbus</extensionID>
-    <extensionID>com.google.code.gson.gson</extensionID>
-    <extensionID>com.android.support.support-v4</extensionID>
-    <extensionID>com.google.android.gms.play-services-base</extensionID>
-    <extensionID>com.google.android.gms.play-services-vision-image-label</extensionID>
-    <extensionID>com.google.firebase.firebase-analytics</extensionID>
-    <extensionID>com.google.firebase.firebase-iid</extensionID>
+	...
     <extensionID>com.google.firebase.firebase-ml-vision</extensionID>
     <extensionID>com.google.firebase.firebase-ml-natural-language</extensionID>
+    <extensionID>com.google.firebase.firebase-ml-vision-image-label-model</extensionID>
+    <extensionID>com.google.firebase.firebase-ml-vision-barcode-model</extensionID>
     <extensionID>com.google.firebase.firebase-ml-vision-face-model</extensionID>
     <extensionID>com.google.firebase.firebase-ml-model-interpreter</extensionID>
     <extensionID>com.tuarua.firebase.VisionANE</extensionID>
@@ -38,7 +34,7 @@ _The following are the lists of Extensions for the full set of Vision components
 
 You will also need to include the following in your app manifest.
 
-````xml
+```xml
 <manifest android:installLocation="auto">
     <uses-sdk android:minSdkVersion="19" android:targetSdkVersion="27" />
     <uses-permission android:name="android.permission.INTERNET"/>
@@ -50,13 +46,27 @@ You will also need to include the following in your app manifest.
     <uses-feature android:name="android.hardware.camera" android:required="false"  />
     <uses-feature android:name="android.hardware.camera.autofocus" />
     <uses-feature android:glEsVersion="0x00020000" android:required="true"/>
-    <!--  -->
     <application android:enabled="true">
-        <meta-data
-            android:name="com.google.firebase.ml.vision.DEPENDENCIES"
-            android:value="face,barcode,text,label" />
-            <!-- To use multiple models: android:value="face,model2,model3" -->
-
+        ...
+	    <service android:name="com.google.firebase.components.ComponentDiscoveryService" >
+	        <meta-data
+                android:name="com.google.firebase.components:com.google.firebase.ml.vision.VisionRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar" />
+            <meta-data
+                android:name="com.google.firebase.components:com.google.firebase.ml.common.CommonComponentRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar" />
+            <meta-data
+                android:name="com.google.firebase.components:com.google.firebase.ml.naturallanguage.NaturalLanguageRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar" />
+            <meta-data
+                android:name="com.google.firebase.components:com.google.firebase.ml.naturallanguage.translate.NaturalLanguageTranslateRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar" />
+            <meta-data
+                android:name="com.google.firebase.components:com.google.firebase.ml.custom.CustomModelRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar" />
+	        ...
+	    </service>
+    
         <!-- If using Barcode and Camera input -->
         <activity android:name="com.tuarua.firebase.ml.vision.PermissionActivity"
             android:theme="@android:style/Theme.Translucent.NoTitleBar.Fullscreen" />
@@ -71,7 +81,7 @@ You will also need to include the following in your app manifest.
     </application>
     
 </manifest>
-`````
+```
 
 -------------
 
@@ -83,9 +93,11 @@ You will also need to include the following in your app manifest.
 
 Firstly, complete the _Configuring the ANE_ section for [Analytics](https://github.com/tuarua/Firebase-ANE/wiki/Analytics---Configuring-the-ANE).
 
+Secondly, complete the _Configuring the ANE_ section for [Remote Config](https://github.com/tuarua/Firebase-ANE/wiki/Remote-Config---Configuring-the-ANE).
+
 _The following are the lists of Extensions for the full set of Vision components. Delete entries not required._
 
-````xml
+```xml
 <extensions>
     <extensionID>com.tuarua.firebase.VisionANE</extensionID>
     <extensionID>com.tuarua.firebase.VisionBarcodeANE</extensionID>
@@ -100,11 +112,11 @@ _The following are the lists of Extensions for the full set of Vision components
     <extensionID>com.tuarua.firebase.ModelInterpreterANE</extensionID>
     ...
 </extensions>
-`````
+```
 
 You will also need to include the following in your app manifest.
 
-````xml
+```xml
 <InfoAdditions>
     <![CDATA[
         <key>NSCameraUsageDescription</key>
@@ -112,6 +124,6 @@ You will also need to include the following in your app manifest.
         ...
     ]]>
 </InfoAdditions>
-`````
+```
 
 You will also need to package **GoogleMVFaceDetectorResources.bundle** and **GoogleMVTextDetectorResources.bundle** in the root when packaging your AIR app if using Face and Text respectively.

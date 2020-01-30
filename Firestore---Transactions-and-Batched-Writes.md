@@ -9,7 +9,7 @@ Batched writes are also useful for migrating large data sets to Cloud Firestore.
 Batched writes have fewer failure cases than transactions and use simpler code. They are not affected by contention issues, because they don't depend on consistently reading any documents. Batched writes execute even when the user's device is offline. The following example shows how to build and commit a batch of writes:
 
 
-````actionscript
+```actionscript
 // Get new write batch
 var batch:WriteBatch = db.batch();
 
@@ -28,4 +28,4 @@ batch.deleteDocument(laRef);
 batch.commit(function(error:FirestoreError):void{
 
 });
-````
+```

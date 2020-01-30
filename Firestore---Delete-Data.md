@@ -2,8 +2,8 @@
 
 To delete a document, use the **remove**() method:
 
-````actionscript
+```actionscript
 db.collection("cities").document("DC").remove(function(path:String, error:FirestoreError):void{
 
 });
-````
+```

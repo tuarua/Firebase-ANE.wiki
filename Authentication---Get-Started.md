@@ -7,13 +7,13 @@ password sign-in to your app.
 
 #### Add Authentication to your app
 
-````actionscript
+```actionscript
 import com.tuarua.firebase.AuthANE;
 
 private var auth:AuthANE;
 
 auth = AuthANE.auth;
-````
+```
 
 #### Sign up new users
 
@@ -21,21 +21,21 @@ Create a form that allows new users to register with your app using their email 
 When a user completes the form, validate the email address and password provided by the user, 
 then pass them to the **createUserWithEmailAndPassword()** method:
 
-````actionscript
+```actionscript
 auth.createUserWithEmailAndPassword("test@test.com", "password", onNewUser);
-````
+```
 
 #### Sign in existing users
 
-````actionscript
+```actionscript
 auth.signIn(new EmailAuthCredential("test@test.com", "password"), onSignedIn);
-````
+```
 
 #### Get user information
 
-````actionscript
+```actionscript
 var user:FirebaseUser = auth.currentUser;
 trace(user.displayName);
 trace(user.email);
 trace(user.photoUrl);
-````
+```

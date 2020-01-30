@@ -13,14 +13,14 @@ File metadata contains common properties such as **name**, **size**, and **conte
 in addition to some less common ones like **contentDisposition** and **timeCreated**. This metadata can be retrieved from 
 a Cloud Storage reference using the **getMetadata** method.
 
-````actionscript
+```actionscript
 // Create reference to the file whose metadata we want to retrieve
 var forestRef:StorageReference = storageRef.child("images/forest.jpg");
 // Get metadata properties
 forestRef.getMetadata(function (metadata:StorageMetadata, error:StorageError):void {
 
 });
-````
+```
 
 #### Update File Metadata
 
@@ -29,7 +29,7 @@ Refer to the [full list](https://firebase.google.com/docs/storage/ios/file-metad
 more information on what properties can be updated. 
 Only the properties specified in the metadata are updated, all others are left unmodified.
 
-````actionscript
+```actionscript
 // Create file metadata to update
 var newMetadata:StorageMetadata = new StorageMetadata();
 newMetadata.cacheControl = "public,max-age=300";
@@ -37,25 +37,25 @@ newMetadata.contentType = "image/jpeg";
 storageRef.updateMetadata(newMetadata, function (error:StorageError):void {
     
 });
-````
+```
 
 You can delete writable metadata properties by passing the empty string:
 
-````actionscript
+```actionscript
 var newMetadata:StorageMetadata = new StorageMetadata();
 newMetadata.contentType = "";
 storageRef.updateMetadata(newMetadata, function (error:StorageError):void {
     
 });
-````
+```
 
 #### Custom Metadata
 
 You can specify custom metadata as an Object containing String properties.
 
-````actionscript
+```actionscript
 newMetadata.customMetadata = {
     "location": "Yosemite, CA, USA",
     "activity": "Hiking"
 };
-````
+```
