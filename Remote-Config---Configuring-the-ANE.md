@@ -20,7 +20,7 @@ You will also need to include the following in your app manifest. Update accordi
     <application android:enabled="true">
         <service android:name="com.google.firebase.components.ComponentDiscoveryService" >
             <meta-data
-                 android:name="com.google.firebase.components:com.google.firebase.remoteconfig.ktx.FirebaseConfigKtxRegistrar"
+                 android:name="com.google.firebase.components:com.google.firebase.remoteconfig.ktx.FirebaseRemoteConfigKtxRegistrar"
                  android:value="com.google.firebase.components.ComponentRegistrar" />
             <meta-data
                  android:name="com.google.firebase.components:com.google.firebase.remoteconfig.RemoteConfigRegistrar"

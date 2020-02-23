@@ -7,7 +7,6 @@ Firstly, complete the _Configuring the ANE_ section for [Analytics](https://gith
 ```xml
 <extensions>
     <extensionID>com.tuarua.google.GoogleSignInANE</extensionID>
-    <extensionID>android.arch.lifecycle.runtime</extensionID>
     <extensionID>com.google.android.gms.play-services-auth</extensionID>
     ...
 </extensions>
