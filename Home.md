@@ -8,7 +8,7 @@ You will need
 
 - AIR 33.0.2.338+
 - Xcode 11.3
-- * wget on macOS via `brew install wget`
+- wget on macOS via `brew install wget`
 - Powershell on Windows
 - [7-Zip](https://www.7-zip.org/) on Windows
 
