@@ -31,6 +31,9 @@ You will also need to include the following in your app manifest. Update **_your
             <meta-data
                  android:name="com.google.firebase.components:com.google.firebase.dynamiclinks.internal.FirebaseDynamicLinkRegistrar"
                  android:value="com.google.firebase.components.ComponentRegistrar" />
+            <meta-data
+                 android:name="com.google.firebase.components:com.google.firebase.dynamiclinks.ktx.FirebaseDynamicLinksRegistrar"
+                 android:value="com.google.firebase.components.ComponentRegistrar" />
          </service>
          ...
     </application>

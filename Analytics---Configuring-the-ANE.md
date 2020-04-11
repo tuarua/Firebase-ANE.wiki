@@ -40,6 +40,9 @@ You will also need to include the following in your app manifest. Update accordi
         <meta-data
             android:name="com.google.firebase.components:com.google.firebase.ktx.FirebaseCommonKtxRegistrar"
             android:value="com.google.firebase.components.ComponentRegistrar" />
+        <meta-data
+            android:name="com.google.firebase.components:com.google.firebase.analytics.ktx.FirebaseAnalyticsKtxRegistrar"
+            android:value="com.google.firebase.components.ComponentRegistrar" />
     </service>
     
     <provider

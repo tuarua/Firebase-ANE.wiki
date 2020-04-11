@@ -23,11 +23,38 @@ remembering to include the _**air.**_ prefix unless you are specifically removin
      <uses-permission android:name="air.[your.app.id].permission.C2D_MESSAGE" />
     ...
     <application android:enabled="true">
+        <service android:name="com.google.firebase.components.ComponentDiscoveryService" >
+        ...
+        <meta-data
+            android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingRegistrar"
+            android:value="com.google.firebase.components.ComponentRegistrar" />
+        <meta-data
+            android:name="com.google.firebase.components:com.google.firebase.datatransport.TransportRegistrar"
+            android:value="com.google.firebase.components.ComponentRegistrar" />
+        <meta-data
+            android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsRegistrar"
+            android:value="com.google.firebase.components.ComponentRegistrar" />
+        ...
+        </service>
         <service android:name="com.tuarua.firebase.messaging.MessagingService">
             <intent-filter>
                 <action android:name="com.google.firebase.MESSAGING_EVENT"/>
             </intent-filter>
         </service>
+        <service
+            android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery">
+            <meta-data
+                android:name="backend:com.google.android.datatransport.cct.CctBackendFactory"
+                android:value="cct" />
+        </service>
+        <service
+            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService"
+            android:exported="false"
+            android:permission="android.permission.BIND_JOB_SERVICE" >
+        </service>
+        <receiver
+            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"
+            android:exported="false" />
     </application>
     
 </manifest>
