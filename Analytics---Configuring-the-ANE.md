@@ -13,7 +13,8 @@ Regardless of which Firebase module(s) you choose to use your project must have 
     <extensionID>androidx.legacy.legacy-support-v4</extensionID>
     <extensionID>com.google.android.gms.play-services-measurement</extensionID>
     <extensionID>com.google.android.gms.play-services-base</extensionID>
-    <extensionID>com.google.firebase.firebase-analytics</extensionID>
+    <extensionID>com.google.firebase.firebase-components</extensionID>
+    <extensionID>com.google.firebase.firebase-analytics-ktx</extensionID>
     <extensionID>com.google.firebase.firebase-iid</extensionID>
     <extensionID>com.tuarua.firebase.FirebaseANE</extensionID>
     <extensionID>com.tuarua.firebase.AnalyticsANE</extensionID>
@@ -42,6 +43,9 @@ You will also need to include the following in your app manifest. Update accordi
             android:value="com.google.firebase.components.ComponentRegistrar" />
         <meta-data
             android:name="com.google.firebase.components:com.google.firebase.analytics.ktx.FirebaseAnalyticsKtxRegistrar"
+            android:value="com.google.firebase.components.ComponentRegistrar" />
+        <meta-data
+            android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsRegistrar"
             android:value="com.google.firebase.components.ComponentRegistrar" />
     </service>
     
