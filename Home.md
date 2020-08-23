@@ -42,19 +42,19 @@ cd /MyMac/dev/AIR/Firebase-ANE/example
 Run the _"get_dependencies"_ scripts for iOS
 
 ```bash
-bash /MyMac/dev/AIR/Firebase-ANE/example/get_ios_dependencies.sh
+bash get_ios_dependencies.sh
 ```
 
 Run the _"get_dependencies"_ scripts for Android
 
 ```bash
-bash /MyMac/dev/AIR/Firebase-ANE/example/get_android_dependencies.sh
+bash get_android_dependencies.sh
 ```
 
 If using Windows for Android use Powershell
 
 ```powershell
-PS get_android_dependencies.ps1
+get_android_dependencies.ps1
 ```
 
 These scripts download the FirebaseANEs and dependencies. eg:
