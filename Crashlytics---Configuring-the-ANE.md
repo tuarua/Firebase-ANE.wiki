@@ -16,15 +16,16 @@ You will also need to include the following in your app manifest. Update accordi
 
 ```xml
 <manifest android:installLocation="auto">
-    <provider 
-        android:authorities="air.com.tuarua.firebaseane.example.crashlyticsinitprovider"
-        android:name="com.crashlytics.android.CrashlyticsInitProvider"
-        android:exported="false"
-        android:initOrder="99" />
-     <meta-data
-        android:name="firebase_crashlytics_collection_enabled"
-        android:value="false" />
-    <activity android:name="com.tuarua.firebase.crashlytics.CrashlyticsActivity" />
+    <application android:enabled="true">
+        <service android:name="com.google.firebase.components.ComponentDiscoveryService" >
+            <meta-data
+                android:name="com.google.firebase.components:com.google.firebase.crashlytics.CrashlyticsRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar" />
+            ...
+         </service>
+        <meta-data
+            android:name="firebase_crashlytics_collection_enabled"
+            android:value="false" />
     ...
 </manifest>
 ```
