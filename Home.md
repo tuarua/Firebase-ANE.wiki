@@ -60,9 +60,9 @@ get_android_dependencies.ps1
 These scripts download the FirebaseANEs and dependencies. eg:
 
  - example/ios_dependencies/*
- - example/android_dependencies/com.google.firebase.firebase-firestore-17.0.1.ane
- - native_extension/FirestoreANE/ane/FirestoreANE.ane
- - native_extension/AnalyticsANE/ane/AnalyticsANE.ane
+ - example/android_dependencies/com.google.firebase.firebase-firestore-ktx-21.5.0.ane
+ - extensions FirestoreANE.ane
+ - extensions/AnalyticsANE.ane
  - etc ... 
 
 #### iOS: Packaging Frameworks Dependencies
