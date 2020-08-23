@@ -44,11 +44,11 @@ To do this we are going to modify FirebaseANE.ane by _zipping_ the xml file into
 Change directory into the _native_extension/ane_ folder eg
 
 ```bash
-cd /MyMac/dev/AIR/Firebase-ANE/native_extension/ane
+cd /MyMac/dev/AIR/Firebase-ANE/example
 ```
 
 ```bash
-bash /MyMac/dev/AIR/Firebase-ANE/native_extension/ane/apply_firebase_config.sh
+bash apply_firebase_config.sh
 ```
 
 If using Windows for Android use Command Prompt
