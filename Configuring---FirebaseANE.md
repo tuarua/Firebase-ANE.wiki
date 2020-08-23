@@ -8,10 +8,11 @@ Create your Android app in [Firebase Console](https://console.firebase.google.co
 
 Download and open **google-services.json** for reference
 
-Create the following file:
+Create the following files:
  
 ```
 example/META-INF/ANE/Android-ARM/com.tuarua.firebase.FirebaseANE-res/values/values.xml
+example/META-INF/ANE/Android-ARM64/com.tuarua.firebase.FirebaseANE-res/values/values.xml
 ```
 
 with the following contents:
