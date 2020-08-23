@@ -7,7 +7,7 @@ Firstly, complete the _Configuring the ANE_ section for [Analytics](https://gith
 ```xml
 <extensions>
     <extensionID>com.tuarua.firebase.StorageANE</extensionID>
-    <extensionID>com.google.firebase.firebase-storage</extensionID>
+    <extensionID>com.google.firebase.firebase-storage-ktx</extensionID>
     ...
 </extensions>
 ```
