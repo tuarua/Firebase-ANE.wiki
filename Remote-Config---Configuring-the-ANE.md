@@ -7,7 +7,7 @@ Firstly, complete the _Configuring the ANE_ section for [Analytics](https://gith
 ```xml
 <extensions>
     <extensionID>com.tuarua.firebase.RemoteConfigANE</extensionID>
-    <extensionID>com.google.firebase.firebase-config</extensionID>
+    <extensionID>com.google.firebase.firebase-config-ktx</extensionID>
     ...
 </extensions>
 ```
