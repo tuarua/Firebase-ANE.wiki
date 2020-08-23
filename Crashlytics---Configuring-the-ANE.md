@@ -7,7 +7,7 @@ Firstly, complete the _Configuring the ANE_ section for [Analytics](https://gith
 ```xml
 <extensions>
     <extensionID>com.tuarua.firebase.CrashlyticsANE</extensionID>
-    <extensionID>com.crashlytics.sdk.android.crashlytics</extensionID>
+    <extensionID>com.google.firebase.firebase-crashlytics</extensionID>
     ...
 </extensions>
 ```
