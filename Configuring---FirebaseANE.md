@@ -11,7 +11,7 @@ Download and open **google-services.json** for reference
 Create the following file:
  
 ```
-native_extension/ane/META-INF/ANE/Android-ARM/com.tuarua.firebase.FirebaseANE-res/values/values.xml
+example/META-INF/ANE/Android-ARM/com.tuarua.firebase.FirebaseANE-res/values/values.xml
 ```
 
 with the following contents:
