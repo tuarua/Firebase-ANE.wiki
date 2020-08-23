@@ -7,7 +7,7 @@ Firstly, complete the _Configuring the ANE_ section for [Analytics](https://gith
 ```xml
 <extensions>
     <extensionID>com.tuarua.firebase.DynamicLinksANE</extensionID>
-    <extensionID>com.google.firebase.firebase-dynamic-links</extensionID>
+    <extensionID>com.google.firebase.firebase-dynamic-links-ktx</extensionID>
     ...
 </extensions>
 ```
