@@ -16,8 +16,8 @@ You must use a device with at least iOS 12.2 and set this as minimum version in 
 
 You will need
 
-- AIR 33.0.2.338+
-- Xcode 11.3
+- AIR 33.1.1.217+
+- Xcode 11.6
 - wget on macOS via `brew install wget`
 - Powershell on Windows
 - [7-Zip](https://www.7-zip.org/) on Windows
