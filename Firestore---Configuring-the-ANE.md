@@ -6,9 +6,9 @@ Firstly, complete the _Configuring the ANE_ section for [Analytics](https://gith
 
 ```xml
 <extensions>
-    <extensionID>com.squareup.okhttp.okhttp</extensionID>
+    <extensionID>com.squareup.okhttp3.okhttp</extensionID>
     <extensionID>com.google.guava.guava</extensionID>
-    <extensionID>com.google.firebase.firebase-firestore</extensionID>
+    <extensionID>com.google.firebase.firebase-firestore-ktx</extensionID>
     <extensionID>com.tuarua.firebase.FirestoreANE</extensionID>
     ...
 </extensions>
