@@ -112,7 +112,7 @@ Crashlytics
 --- 
 
 
-MLKit
+Vision
 
 1. [[Introduction| MLKit - Introduction]]
 2. [[Configuring the ANE|Vision - Configuring the ANE]]
