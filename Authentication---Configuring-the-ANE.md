@@ -6,6 +6,7 @@ Firstly, complete the _Configuring the ANE_ section for [Analytics](https://gith
 
 ```xml
 <extensions>
+    <extensionID>com.google.android.gms.play-services-auth</extensionID>
     <extensionID>com.google.firebase.firebase-auth-ktx</extensionID>
     <extensionID>com.tuarua.firebase.AuthANE</extensionID>
     ...
