@@ -37,7 +37,7 @@ Change directory into the _example_ folder eg
 cd /MyMac/dev/AIR/Firebase-ANE/example
 ```
 
-Run the _"air-tools"_ command (You will need .NET Core runtime installed, see above)
+Run the _"air-tools"_ command (You will need [.Net Core Runtime](https://dotnet.microsoft.com/download/dotnet-core/3.1) installed)
 
 ```bash
 ./air-tools install
