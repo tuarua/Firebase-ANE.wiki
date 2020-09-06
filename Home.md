@@ -4,7 +4,7 @@
 
 ### iOS
 
-The latest version (0.13.0) is built against iOS 13.3 SDK and now working.
+The latest version (0.14.0) is built against iOS 13.3 SDK and now working.
 You must use a device with at least iOS 12.2 and set this as minimum version in you InfoAdditions
 
 ```
@@ -18,9 +18,7 @@ You will need
 
 - AIR 33.1.1.217+
 - Xcode 11.6
-- wget on macOS via `brew install wget`
-- Powershell on Windows
-- [7-Zip](https://www.7-zip.org/) on Windows
+- [.Net Core Runtime](https://dotnet.microsoft.com/download/dotnet-core/3.1)
 
 
 #### Downloading Required Files
@@ -39,31 +37,23 @@ Change directory into the _example_ folder eg
 cd /MyMac/dev/AIR/Firebase-ANE/example
 ```
 
-Run the _"get_dependencies"_ scripts for iOS
+Run the _"air-tools"_ command (You will need .NET Core runtime installed, see above)
 
 ```bash
-bash get_ios_dependencies.sh
+./air-tools install
 ```
 
-Run the _"get_dependencies"_ scripts for Android
+If using Windows for Android use
 
 ```bash
-bash get_android_dependencies.sh
+air-tools.bat install
 ```
 
-If using Windows for Android use Powershell
+**NEW** This tool now: 
 
-```powershell
-get_android_dependencies.ps1
-```
+1. Downloads the Firebase ANEs and dependencies.
+1. Applies all required Android Manifest, InfoAdditons and Entitlements to your app.xml. See air package.json
 
-These scripts download the FirebaseANEs and dependencies. eg:
-
- - example/ios_dependencies/*
- - example/android_dependencies/com.google.firebase.firebase-firestore-ktx-21.5.0.ane
- - extensions FirestoreANE.ane
- - extensions/AnalyticsANE.ane
- - etc ... 
 
 #### iOS: Packaging Frameworks Dependencies
 
