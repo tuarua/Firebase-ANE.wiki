@@ -6,7 +6,9 @@ Firstly, complete the _Configuring the ANE_ section for [Analytics](https://gith
 
 Secondly, complete the _Configuring the ANE_ section for [Remote Config](https://github.com/tuarua/Firebase-ANE/wiki/Remote-Config---Configuring-the-ANE).
 
-_The following are the lists of Extensions for the full set of Vision components. Delete entries not required._
+Add the following to your _**air_package.json**_.
+
+_This is the full set of Vision components. Delete entries not required._
 
 ```xml
 {
