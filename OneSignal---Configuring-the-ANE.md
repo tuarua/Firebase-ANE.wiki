@@ -7,13 +7,13 @@ Add the following to your _**air_package.json**_ and update the _onesignal_app_i
 
 ```json
 {
-    "variables": {
-        "onesignal_app_id": "xxxx-x-x-x-xxxx",
-        "onesignal_google_project_number": ""
+   "variables": {
+     "onesignal_app_id": "xxxx-x-x-x-xxxx",
+     "onesignal_google_project_number": ""
   },
   "dependencies": {
 
-      "com.tuarua.firebase.OneSignalANE": "0.14.0",
+    "com.tuarua.firebase.OneSignalANE": "0.14.0",
   }
 }
 ```
