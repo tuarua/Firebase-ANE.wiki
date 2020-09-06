@@ -13,7 +13,7 @@ Add the following to your _**air_package.json**_ and update the _onesignal_app_i
   },
   "dependencies": {
 
-    "com.tuarua.firebase.OneSignalANE": "0.14.0",
+      "com.tuarua.firebase.OneSignalANE": "0.14.0",
   }
 }
 ```
