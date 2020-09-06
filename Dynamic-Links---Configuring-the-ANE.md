@@ -14,7 +14,7 @@ Add the following to your _**air_package.json**_ and update the _firebase_*_ val
   },
   "dependencies": {
 
-    "com.tuarua.firebase.OneSignalANE": "0.14.0",
+    "com.tuarua.firebase.DynamicLinksANE": "0.14.0",
   }
 }
 ```
