@@ -17,7 +17,7 @@ Add the following to your _**air_package.json**_.
 Then run the install command
 
 ```bash
-./air-tools install
+air-tools install
 ```
 
 -------------
