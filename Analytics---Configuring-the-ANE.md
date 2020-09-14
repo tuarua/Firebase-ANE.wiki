@@ -1,6 +1,4 @@
-## Android
-
-##### The ANE + Dependencies
+>N.B. You must use a **Mac** to build an **iOS** app using this ANE. Windows is **NOT** supported.
 
 The following is the required minimum _**air_package.json**_ setup for using Firebase.
 
@@ -27,24 +25,4 @@ Regardless of which Firebase module(s) you choose to use your project must have 
 
 _**air-tools**_ now manages the AndroidManifest, InfoAdditions and Entitlements entries.
 
--------------
 
-## iOS
-
-##### The ANE + Dependencies
-
->N.B. You must use a **Mac** to build an **iOS** app using this ANE. Windows is **NOT** supported.
-
-The following are also required if building for iOS.
-
-```json
-{
-  
-  "dependencies": {
-    
-    "com.tuarua.firebase.FirebaseIosDependencies": "0.14.0",
-    "com.tuarua.FreSwift": "4.5.0",
-    "com.tuarua.AIRSDK_additions": "4.5.0"
-  }
-}
-```
