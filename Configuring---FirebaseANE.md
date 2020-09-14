@@ -18,13 +18,7 @@ cd /MyMac/dev/AIR/Firebase-ANE/example
 ```
 
 ```bash
-./air-tools apply-firebase-config google-services.json
-```
-
-If using Windows for Android use Command Prompt
-
-```bash
-air-tools.bat apply-firebase-config google-services.json
+air-tools apply-firebase-config google-services.json
 ```
 
 -------------
