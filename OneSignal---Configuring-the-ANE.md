@@ -21,5 +21,5 @@ Add the following to your _**air_package.json**_ and update the _onesignal_app_i
 Then run the install command
 
 ```bash
-./air-tools install
+air-tools install
 ```
