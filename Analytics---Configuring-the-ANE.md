@@ -23,6 +23,6 @@ Regardless of which Firebase module(s) you choose to use your project must have 
 }
 ```
 
-_**air-tools**_ now manages the AndroidManifest, InfoAdditions and Entitlements entries.
+_**air-tools**_ downloads ANE dependencies, merging AndroidManifest, InfoAdditions and Entitlements entries.
 
 
