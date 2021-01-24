@@ -99,3 +99,26 @@ db.collection("users").document("frank").updateData({
     "favorites.color": "Red"
 });
 ```
+
+#### Server Timestamp
+
+You can set a field in your document to a server timestamp which tracks when the server receives the update.
+
+```actionscript
+db.collection("objects").document("some-id").updateData({
+    "lastUpdated": FieldValue.serverTimestamp()
+});
+```
+
+#### Increment a numeric value
+
+You can increment or decrement a numeric field value as shown in the following example. An increment operation increases or decreases the current value of a field by the given amount. If the field does not exist or if the current field value is not a numeric value, the operation sets the field to the given value.
+
+```actionscript
+var washingtonRef:DocumentReference = db.collection("cities").document("DC")
+
+// Atomically increment the population of the city by 50.
+washingtonRef.updateData({
+    "population": FieldValue.increment(50)
+});
+```
