@@ -1,4 +1,4 @@
-> The contents of this page are based on the original [Firebase Documentation](https://firebase.google.com/docs/firestore/data-model)
+> The contents of this page are based on the original [Firebase Documentation](https://firebase.google.com/docs/firestore/manage-data/add-data#swift)
 
 There are several ways to write data to Cloud Firestore:
  - Set the data of a document within a collection, explicitly specifying a document identifier.
